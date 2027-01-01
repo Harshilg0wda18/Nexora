@@ -1,0 +1,251 @@
+product_id,name,category_name
+1,"Peter England Maroon Shirt",Shirts
+2,"Peter England Green Shirt",Shirts
+3,"Peter England Blue Shirt",Shirts
+4,"Peter England White Shirt",Shirts
+5,"Peter England Black Shirt",Shirts
+6,"Allen Solly Maroon Shirt",Shirts
+7,"Allen Solly Green Shirt",Shirts
+8,"Allen Solly Blue Shirt",Shirts
+9,"Allen Solly White Shirt",Shirts
+10,"Allen Solly Black Shirt",Shirts
+11,"Van Heusen Maroon Shirt",Shirts
+12,"Van Heusen Green Shirt",Shirts
+13,"Van Heusen Blue Shirt",Shirts
+14,"Van Heusen White Shirt",Shirts
+15,"Van Heusen Black Shirt",Shirts
+16,"Louis Philippe Maroon Shirt",Shirts
+17,"Louis Philippe Green Shirt",Shirts
+18,"Louis Philippe Blue Shirt",Shirts
+19,"Louis Philippe White Shirt",Shirts
+20,"Louis Philippe Black Shirt",Shirts
+21,"Roadster Maroon Shirt",Shirts
+22,"Roadster Green Shirt",Shirts
+23,"Roadster Blue Shirt",Shirts
+24,"Roadster White Shirt",Shirts
+25,"Roadster Black Shirt",Shirts
+26,"US Polo Maroon Shirt",Shirts
+27,"US Polo Green Shirt",Shirts
+28,"US Polo Blue Shirt",Shirts
+29,"US Polo White Shirt",Shirts
+30,"US Polo Black Shirt",Shirts
+31,"Levis Maroon Shirt",Shirts
+32,"Levis Green Shirt",Shirts
+33,"Levis Blue Shirt",Shirts
+34,"Levis White Shirt",Shirts
+35,"Levis Black Shirt",Shirts
+36,"Wrangler Maroon Shirt",Shirts
+37,"Wrangler Green Shirt",Shirts
+38,"Wrangler Blue Shirt",Shirts
+39,"Wrangler White Shirt",Shirts
+40,"Wrangler Black Shirt",Shirts
+41,"Raymond Maroon Shirt",Shirts
+42,"Raymond Green Shirt",Shirts
+43,"Raymond Blue Shirt",Shirts
+44,"Raymond White Shirt",Shirts
+45,"Raymond Black Shirt",Shirts
+46,"Mufti Maroon Shirt",Shirts
+47,"Mufti Green Shirt",Shirts
+48,"Mufti Blue Shirt",Shirts
+49,"Mufti White Shirt",Shirts
+50,"Mufti Black Shirt",Shirts
+64,"Levis Relaxed Fit Pants",Pants
+65,"Levis Formal Trousers",Pants
+66,"Levis Cotton Chinos",Pants
+67,"Levis Cargo Pants",Pants
+68,"Levis Slim Fit Jeans",Pants
+69,"Wrangler Relaxed Fit Pants",Pants
+70,"Wrangler Formal Trousers",Pants
+71,"Wrangler Cotton Chinos",Pants
+72,"Wrangler Cargo Pants",Pants
+73,"Wrangler Slim Fit Jeans",Pants
+74,"Lee Relaxed Fit Pants",Pants
+75,"Lee Formal Trousers",Pants
+76,"Lee Cotton Chinos",Pants
+77,"Lee Cargo Pants",Pants
+78,"Lee Slim Fit Jeans",Pants
+79,"Roadster Relaxed Fit Pants",Pants
+80,"Roadster Formal Trousers",Pants
+81,"Roadster Cotton Chinos",Pants
+82,"Roadster Cargo Pants",Pants
+83,"Roadster Slim Fit Jeans",Pants
+84,"Pepe Jeans Relaxed Fit Pants",Pants
+85,"Pepe Jeans Formal Trousers",Pants
+86,"Pepe Jeans Cotton Chinos",Pants
+87,"Pepe Jeans Cargo Pants",Pants
+88,"Pepe Jeans Slim Fit Jeans",Pants
+89,"Flying Machine Relaxed Fit Pants",Pants
+90,"Flying Machine Formal Trousers",Pants
+91,"Flying Machine Cotton Chinos",Pants
+92,"Flying Machine Cargo Pants",Pants
+93,"Flying Machine Slim Fit Jeans",Pants
+94,"Allen Solly Relaxed Fit Pants",Pants
+95,"Allen Solly Formal Trousers",Pants
+96,"Allen Solly Cotton Chinos",Pants
+97,"Allen Solly Cargo Pants",Pants
+98,"Allen Solly Slim Fit Jeans",Pants
+99,"Peter England Relaxed Fit Pants",Pants
+100,"Peter England Formal Trousers",Pants
+101,"Peter England Cotton Chinos",Pants
+102,"Peter England Cargo Pants",Pants
+103,"Peter England Slim Fit Jeans",Pants
+104,"Mufti Relaxed Fit Pants",Pants
+105,"Mufti Formal Trousers",Pants
+106,"Mufti Cotton Chinos",Pants
+107,"Mufti Cargo Pants",Pants
+108,"Mufti Slim Fit Jeans",Pants
+109,"US Polo Relaxed Fit Pants",Pants
+110,"US Polo Formal Trousers",Pants
+111,"US Polo Cotton Chinos",Pants
+112,"US Polo Cargo Pants",Pants
+113,"US Polo Slim Fit Jeans",Pants
+127,"Wallet - Modern",Accessories
+128,"Wallet - Luxury",Accessories
+129,"Wallet - Sport",Accessories
+130,"Wallet - Premium",Accessories
+131,"Wallet - Classic",Accessories
+132,"Sunglasses - Modern",Accessories
+133,"Sunglasses - Luxury",Accessories
+134,"Sunglasses - Sport",Accessories
+135,"Sunglasses - Premium",Accessories
+136,"Sunglasses - Classic",Accessories
+137,"Wrist Watch - Modern",Accessories
+138,"Wrist Watch - Luxury",Accessories
+139,"Wrist Watch - Sport",Accessories
+140,"Wrist Watch - Premium",Accessories
+141,"Wrist Watch - Classic",Accessories
+142,"Backpack - Modern",Accessories
+143,"Backpack - Luxury",Accessories
+144,"Backpack - Sport",Accessories
+145,"Backpack - Premium",Accessories
+146,"Backpack - Classic",Accessories
+147,"Belt - Modern",Accessories
+148,"Belt - Luxury",Accessories
+149,"Belt - Sport",Accessories
+150,"Belt - Premium",Accessories
+151,"Belt - Classic",Accessories
+152,"Cap - Modern",Accessories
+153,"Cap - Luxury",Accessories
+154,"Cap - Sport",Accessories
+155,"Cap - Premium",Accessories
+156,"Cap - Classic",Accessories
+157,"Bracelet - Modern",Accessories
+158,"Bracelet - Luxury",Accessories
+159,"Bracelet - Sport",Accessories
+160,"Bracelet - Premium",Accessories
+161,"Bracelet - Classic",Accessories
+162,"Perfume - Modern",Accessories
+163,"Perfume - Luxury",Accessories
+164,"Perfume - Sport",Accessories
+165,"Perfume - Premium",Accessories
+166,"Perfume - Classic",Accessories
+167,"Travel Bag - Modern",Accessories
+168,"Travel Bag - Luxury",Accessories
+169,"Travel Bag - Sport",Accessories
+170,"Travel Bag - Premium",Accessories
+171,"Travel Bag - Classic",Accessories
+172,"Keychain - Modern",Accessories
+173,"Keychain - Luxury",Accessories
+174,"Keychain - Sport",Accessories
+175,"Keychain - Premium",Accessories
+176,"Keychain - Classic",Accessories
+190,"iPhone 16 Pro - Green",Mobiles
+191,"iPhone 16 Pro - Silver",Mobiles
+192,"iPhone 16 Pro - Blue",Mobiles
+193,"iPhone 16 Pro - White",Mobiles
+194,"iPhone 16 Pro - Black",Mobiles
+195,"Samsung Galaxy S25 - Green",Mobiles
+196,"Samsung Galaxy S25 - Silver",Mobiles
+197,"Samsung Galaxy S25 - Blue",Mobiles
+198,"Samsung Galaxy S25 - White",Mobiles
+199,"Samsung Galaxy S25 - Black",Mobiles
+200,"OnePlus 13R - Green",Mobiles
+201,"OnePlus 13R - Silver",Mobiles
+202,"OnePlus 13R - Blue",Mobiles
+203,"OnePlus 13R - White",Mobiles
+204,"OnePlus 13R - Black",Mobiles
+205,"Google Pixel 9 Pro - Green",Mobiles
+206,"Google Pixel 9 Pro - Silver",Mobiles
+207,"Google Pixel 9 Pro - Blue",Mobiles
+208,"Google Pixel 9 Pro - White",Mobiles
+209,"Google Pixel 9 Pro - Black",Mobiles
+210,"Redmi Note 14 Pro - Green",Mobiles
+211,"Redmi Note 14 Pro - Silver",Mobiles
+212,"Redmi Note 14 Pro - Blue",Mobiles
+213,"Redmi Note 14 Pro - White",Mobiles
+214,"Redmi Note 14 Pro - Black",Mobiles
+215,"Vivo V50 Pro - Green",Mobiles
+216,"Vivo V50 Pro - Silver",Mobiles
+217,"Vivo V50 Pro - Blue",Mobiles
+218,"Vivo V50 Pro - White",Mobiles
+219,"Vivo V50 Pro - Black",Mobiles
+220,"OPPO Find X8 - Green",Mobiles
+221,"OPPO Find X8 - Silver",Mobiles
+222,"OPPO Find X8 - Blue",Mobiles
+223,"OPPO Find X8 - White",Mobiles
+224,"OPPO Find X8 - Black",Mobiles
+225,"Realme GT 7 Pro - Green",Mobiles
+226,"Realme GT 7 Pro - Silver",Mobiles
+227,"Realme GT 7 Pro - Blue",Mobiles
+228,"Realme GT 7 Pro - White",Mobiles
+229,"Realme GT 7 Pro - Black",Mobiles
+230,"Motorola Edge 50 Pro - Green",Mobiles
+231,"Motorola Edge 50 Pro - Silver",Mobiles
+232,"Motorola Edge 50 Pro - Blue",Mobiles
+233,"Motorola Edge 50 Pro - White",Mobiles
+234,"Motorola Edge 50 Pro - Black",Mobiles
+235,"Nothing Phone 2a - Green",Mobiles
+236,"Nothing Phone 2a - Silver",Mobiles
+237,"Nothing Phone 2a - Blue",Mobiles
+238,"Nothing Phone 2a - White",Mobiles
+239,"Nothing Phone 2a - Black",Mobiles
+253,"Fast Charger - Ultra","Mobile Accessories"
+254,"Fast Charger - Premium","Mobile Accessories"
+255,"Fast Charger - Pro","Mobile Accessories"
+256,"Fast Charger - Standard","Mobile Accessories"
+257,"Fast Charger - Basic","Mobile Accessories"
+258,"USB Cable - Ultra","Mobile Accessories"
+259,"USB Cable - Premium","Mobile Accessories"
+260,"USB Cable - Pro","Mobile Accessories"
+261,"USB Cable - Standard","Mobile Accessories"
+262,"USB Cable - Basic","Mobile Accessories"
+263,"Power Bank - Ultra","Mobile Accessories"
+264,"Power Bank - Premium","Mobile Accessories"
+265,"Power Bank - Pro","Mobile Accessories"
+266,"Power Bank - Standard","Mobile Accessories"
+267,"Power Bank - Basic","Mobile Accessories"
+268,"Wireless Earbuds - Ultra","Mobile Accessories"
+269,"Wireless Earbuds - Premium","Mobile Accessories"
+270,"Wireless Earbuds - Pro","Mobile Accessories"
+271,"Wireless Earbuds - Standard","Mobile Accessories"
+272,"Wireless Earbuds - Basic","Mobile Accessories"
+273,"Bluetooth Headphones - Ultra","Mobile Accessories"
+274,"Bluetooth Headphones - Premium","Mobile Accessories"
+275,"Bluetooth Headphones - Pro","Mobile Accessories"
+276,"Bluetooth Headphones - Standard","Mobile Accessories"
+277,"Bluetooth Headphones - Basic","Mobile Accessories"
+278,"Mobile Case - Ultra","Mobile Accessories"
+279,"Mobile Case - Premium","Mobile Accessories"
+280,"Mobile Case - Pro","Mobile Accessories"
+281,"Mobile Case - Standard","Mobile Accessories"
+282,"Mobile Case - Basic","Mobile Accessories"
+283,"Screen Protector - Ultra","Mobile Accessories"
+284,"Screen Protector - Premium","Mobile Accessories"
+285,"Screen Protector - Pro","Mobile Accessories"
+286,"Screen Protector - Standard","Mobile Accessories"
+287,"Screen Protector - Basic","Mobile Accessories"
+288,"Bluetooth Speaker - Ultra","Mobile Accessories"
+289,"Bluetooth Speaker - Premium","Mobile Accessories"
+290,"Bluetooth Speaker - Pro","Mobile Accessories"
+291,"Bluetooth Speaker - Standard","Mobile Accessories"
+292,"Bluetooth Speaker - Basic","Mobile Accessories"
+293,"Mobile Stand - Ultra","Mobile Accessories"
+294,"Mobile Stand - Premium","Mobile Accessories"
+295,"Mobile Stand - Pro","Mobile Accessories"
+296,"Mobile Stand - Standard","Mobile Accessories"
+297,"Mobile Stand - Basic","Mobile Accessories"
+298,"Wireless Charging Pad - Ultra","Mobile Accessories"
+299,"Wireless Charging Pad - Premium","Mobile Accessories"
+300,"Wireless Charging Pad - Pro","Mobile Accessories"
+301,"Wireless Charging Pad - Standard","Mobile Accessories"
+302,"Wireless Charging Pad - Basic","Mobile Accessories"

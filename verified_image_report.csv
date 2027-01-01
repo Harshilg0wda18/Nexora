@@ -1,0 +1,251 @@
+﻿product_id,name,category_name,status,local_image_path,source_type,source_or_license,notes
+1,Peter England Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+2,Peter England Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+3,Peter England Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+4,Peter England White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+5,Peter England Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+6,Allen Solly Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+7,Allen Solly Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+8,Allen Solly Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+9,Allen Solly White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+10,Allen Solly Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+11,Van Heusen Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+12,Van Heusen Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+13,Van Heusen Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+14,Van Heusen White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+15,Van Heusen Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+16,Louis Philippe Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+17,Louis Philippe Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+18,Louis Philippe Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+19,Louis Philippe White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+20,Louis Philippe Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+21,Roadster Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+22,Roadster Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+23,Roadster Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+24,Roadster White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+25,Roadster Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+26,US Polo Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+27,US Polo Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+28,US Polo Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+29,US Polo White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+30,US Polo Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+31,Levis Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+32,Levis Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+33,Levis Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+34,Levis White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+35,Levis Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+36,Wrangler Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+37,Wrangler Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+38,Wrangler Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+39,Wrangler White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+40,Wrangler Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+41,Raymond Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+42,Raymond Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+43,Raymond Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+44,Raymond White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+45,Raymond Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+46,Mufti Maroon Shirt,Shirts,MATCHED,/product-images/shirt-maroon.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg maroon formal shirt
+47,Mufti Green Shirt,Shirts,MATCHED,/product-images/shirt-green.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg emerald green formal shirt
+48,Mufti Blue Shirt,Shirts,MATCHED,/product-images/shirt-blue.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg royal blue formal shirt
+49,Mufti White Shirt,Shirts,MATCHED,/product-images/shirt-white.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg white formal shirt
+50,Mufti Black Shirt,Shirts,MATCHED,/product-images/shirt-black.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black formal shirt
+64,Levis Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+65,Levis Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+66,Levis Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+67,Levis Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+68,Levis Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+69,Wrangler Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+70,Wrangler Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+71,Wrangler Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+72,Wrangler Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+73,Wrangler Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+74,Lee Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+75,Lee Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+76,Lee Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+77,Lee Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+78,Lee Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+79,Roadster Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+80,Roadster Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+81,Roadster Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+82,Roadster Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+83,Roadster Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+84,Pepe Jeans Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+85,Pepe Jeans Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+86,Pepe Jeans Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+87,Pepe Jeans Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+88,Pepe Jeans Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+89,Flying Machine Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+90,Flying Machine Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+91,Flying Machine Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+92,Flying Machine Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+93,Flying Machine Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+94,Allen Solly Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+95,Allen Solly Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+96,Allen Solly Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+97,Allen Solly Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+98,Allen Solly Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+99,Peter England Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+100,Peter England Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+101,Peter England Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+102,Peter England Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+103,Peter England Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+104,Mufti Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+105,Mufti Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+106,Mufti Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+107,Mufti Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+108,Mufti Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+109,US Polo Relaxed Fit Pants,Pants,MATCHED,/product-images/pants-relaxed-fit.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg khaki relaxed-fit pants
+110,US Polo Formal Trousers,Pants,MATCHED,/product-images/pants-formal-trousers.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal formal trousers
+111,US Polo Cotton Chinos,Pants,PRESERVED,/product-images/product-66.jpg,Openverse / Flickr,CC BY 2.0 - Menswear Market,Preserved existing clean chino stack photo
+112,US Polo Cargo Pants,Pants,PRESERVED,/product-images/product-67.jpg,Openverse / Flickr,CC BY-SA 2.0 - May Lee213,Preserved existing white-bg navy cargo pants photo
+113,US Polo Slim Fit Jeans,Pants,UNMATCHED,,,,Image generation quota exhausted; removed unrelated/avatar image
+127,Wallet - Modern,Accessories,MATCHED,/product-images/acc-wallet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg leather bifold wallet
+128,Wallet - Luxury,Accessories,MATCHED,/product-images/acc-wallet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg leather bifold wallet
+129,Wallet - Sport,Accessories,MATCHED,/product-images/acc-wallet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg leather bifold wallet
+130,Wallet - Premium,Accessories,MATCHED,/product-images/acc-wallet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg leather bifold wallet
+131,Wallet - Classic,Accessories,MATCHED,/product-images/acc-wallet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg leather bifold wallet
+132,Sunglasses - Modern,Accessories,MATCHED,/product-images/demo-154.webp,DummyJSON CDN,Demo product asset (local),Tortoiseshell wayfarer sunglasses on white bg
+133,Sunglasses - Luxury,Accessories,MATCHED,/product-images/demo-155.webp,DummyJSON CDN,Demo product asset (local),Classic aviator sunglasses on white bg
+134,Sunglasses - Sport,Accessories,MATCHED,/product-images/demo-156.webp,DummyJSON CDN,Demo product asset (local),Green tinted sport sunglasses on white bg
+135,Sunglasses - Premium,Accessories,MATCHED,/product-images/demo-155.webp,DummyJSON CDN,Demo product asset (local),Classic aviator sunglasses (excluded pixel party glasses)
+136,Sunglasses - Classic,Accessories,PRESERVED,/product-images/demo-158.webp,DummyJSON CDN,Demo product asset (local),Preserved sunglasses photo on white bg
+137,Wrist Watch - Modern,Accessories,MATCHED,/product-images/demo-94.webp,DummyJSON CDN,Demo product asset (local),Longines Master Collection steel watch on white bg
+138,Wrist Watch - Luxury,Accessories,MATCHED,/product-images/demo-97.webp,DummyJSON CDN,Demo product asset (local),Two-tone classic datejust watch on white bg
+139,Wrist Watch - Sport,Accessories,MATCHED,/product-images/demo-98.webp,DummyJSON CDN,Demo product asset (local),Dive-style sport watch on white bg
+140,Wrist Watch - Premium,Accessories,MATCHED,/product-images/demo-96.webp,DummyJSON CDN,Demo product asset (local),Moonphase leather strap watch on white bg
+141,Wrist Watch - Classic,Accessories,PRESERVED,/product-images/demo-93.webp,DummyJSON CDN,Demo product asset (local),Preserved brown leather strap watch on white bg
+142,Backpack - Modern,Accessories,PRESERVED,/product-images/demo-175.webp,DummyJSON CDN,Demo product asset (local),Preserved white faux-leather backpack
+143,Backpack - Luxury,Accessories,PRESERVED,/product-images/demo-175.webp,DummyJSON CDN,Demo product asset (local),Preserved white faux-leather backpack
+144,Backpack - Sport,Accessories,PRESERVED,/product-images/demo-175.webp,DummyJSON CDN,Demo product asset (local),Preserved white faux-leather backpack
+145,Backpack - Premium,Accessories,PRESERVED,/product-images/demo-175.webp,DummyJSON CDN,Demo product asset (local),Preserved white faux-leather backpack
+146,Backpack - Classic,Accessories,PRESERVED,/product-images/demo-175.webp,DummyJSON CDN,Demo product asset (local),Preserved white faux-leather backpack
+147,Belt - Modern,Accessories,UNMATCHED,,,,Image generation quota exhausted; removed wrong image if any
+148,Belt - Luxury,Accessories,UNMATCHED,,,,Image generation quota exhausted; removed wrong image if any
+149,Belt - Sport,Accessories,UNMATCHED,,,,Image generation quota exhausted; removed wrong image if any
+150,Belt - Premium,Accessories,UNMATCHED,,,,Image generation quota exhausted; removed wrong image if any
+151,Belt - Classic,Accessories,UNMATCHED,,,,Image generation quota exhausted; removed wrong image if any
+152,Cap - Modern,Accessories,MATCHED,/product-images/acc-cap.jpg,Generated Studio Photo,Original asset (full reuse),Replaced wrongly assigned cooking pot
+153,Cap - Luxury,Accessories,MATCHED,/product-images/acc-cap.jpg,Generated Studio Photo,Original asset (full reuse),Replaced wrongly assigned cooking pot
+154,Cap - Sport,Accessories,MATCHED,/product-images/acc-cap.jpg,Generated Studio Photo,Original asset (full reuse),Replaced wrongly assigned cooking pot
+155,Cap - Premium,Accessories,MATCHED,/product-images/acc-cap.jpg,Generated Studio Photo,Original asset (full reuse),Replaced wrongly assigned cooking pot
+156,Cap - Classic,Accessories,MATCHED,/product-images/acc-cap.jpg,Generated Studio Photo,Original asset (full reuse),Replaced wrongly assigned cooking pot
+157,Bracelet - Modern,Accessories,MATCHED,/product-images/acc-bracelet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided leather & steel bracelet
+158,Bracelet - Luxury,Accessories,MATCHED,/product-images/acc-bracelet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided leather & steel bracelet
+159,Bracelet - Sport,Accessories,MATCHED,/product-images/acc-bracelet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided leather & steel bracelet
+160,Bracelet - Premium,Accessories,MATCHED,/product-images/acc-bracelet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided leather & steel bracelet
+161,Bracelet - Classic,Accessories,MATCHED,/product-images/acc-bracelet.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided leather & steel bracelet
+162,Perfume - Modern,Accessories,MATCHED,/product-images/demo-6.webp,DummyJSON CDN,Demo product asset (local),Minimalist perfume bottle (CK One) on white bg
+163,Perfume - Luxury,Accessories,MATCHED,/product-images/demo-7.webp,DummyJSON CDN,Demo product asset (local),Black luxury perfume bottle (Chanel Coco Noir)
+164,Perfume - Sport,Accessories,MATCHED,/product-images/demo-9.webp,DummyJSON CDN,Demo product asset (local),Fresh perfume bottle (Dolce Shine) on white bg
+165,Perfume - Premium,Accessories,MATCHED,/product-images/demo-8.webp,DummyJSON CDN,Demo product asset (local),Gold perfume bottle (Dior J'adore) on white bg
+166,Perfume - Classic,Accessories,MATCHED,/product-images/demo-10.webp,DummyJSON CDN,Demo product asset (local),Classic perfume bottle (Gucci Bloom) on white bg
+167,Travel Bag - Modern,Accessories,MATCHED,/product-images/acc-travel-bag.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal & leather duffel travel bag
+168,Travel Bag - Luxury,Accessories,MATCHED,/product-images/acc-travel-bag.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal & leather duffel travel bag
+169,Travel Bag - Sport,Accessories,MATCHED,/product-images/acc-travel-bag.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal & leather duffel travel bag
+170,Travel Bag - Premium,Accessories,MATCHED,/product-images/acc-travel-bag.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal & leather duffel travel bag
+171,Travel Bag - Classic,Accessories,MATCHED,/product-images/acc-travel-bag.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg charcoal & leather duffel travel bag
+172,Keychain - Modern,Accessories,MATCHED,/product-images/acc-keychain.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black leather & steel keychain
+173,Keychain - Luxury,Accessories,MATCHED,/product-images/acc-keychain.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black leather & steel keychain
+174,Keychain - Sport,Accessories,MATCHED,/product-images/acc-keychain.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black leather & steel keychain
+175,Keychain - Premium,Accessories,MATCHED,/product-images/acc-keychain.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black leather & steel keychain
+176,Keychain - Classic,Accessories,MATCHED,/product-images/acc-keychain.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg black leather & steel keychain
+190,iPhone 16 Pro - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+191,iPhone 16 Pro - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+192,iPhone 16 Pro - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+193,iPhone 16 Pro - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+194,iPhone 16 Pro - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+195,Samsung Galaxy S25 - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+196,Samsung Galaxy S25 - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+197,Samsung Galaxy S25 - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+198,Samsung Galaxy S25 - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+199,Samsung Galaxy S25 - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+200,OnePlus 13R - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+201,OnePlus 13R - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+202,OnePlus 13R - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+203,OnePlus 13R - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+204,OnePlus 13R - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+205,Google Pixel 9 Pro - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+206,Google Pixel 9 Pro - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+207,Google Pixel 9 Pro - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+208,Google Pixel 9 Pro - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+209,Google Pixel 9 Pro - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+210,Redmi Note 14 Pro - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+211,Redmi Note 14 Pro - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+212,Redmi Note 14 Pro - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+213,Redmi Note 14 Pro - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+214,Redmi Note 14 Pro - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+215,Vivo V50 Pro - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+216,Vivo V50 Pro - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+217,Vivo V50 Pro - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+218,Vivo V50 Pro - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+219,Vivo V50 Pro - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+220,OPPO Find X8 - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+221,OPPO Find X8 - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+222,OPPO Find X8 - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+223,OPPO Find X8 - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+224,OPPO Find X8 - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+225,Realme GT 7 Pro - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+226,Realme GT 7 Pro - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+227,Realme GT 7 Pro - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+228,Realme GT 7 Pro - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+229,Realme GT 7 Pro - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+230,Motorola Edge 50 Pro - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+231,Motorola Edge 50 Pro - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+232,Motorola Edge 50 Pro - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+233,Motorola Edge 50 Pro - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+234,Motorola Edge 50 Pro - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+235,Nothing Phone 2a - Green,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+236,Nothing Phone 2a - Silver,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+237,Nothing Phone 2a - Blue,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+238,Nothing Phone 2a - White,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+239,Nothing Phone 2a - Black,Mobiles,UNMATCHED,,,,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+253,Fast Charger - Ultra,Mobile Accessories,MATCHED,/product-images/demo-104.webp,DummyJSON CDN,Demo product asset (local),Wall charger adapter & cable (replaced wireless pad)
+254,Fast Charger - Premium,Mobile Accessories,MATCHED,/product-images/demo-104.webp,DummyJSON CDN,Demo product asset (local),Wall charger adapter & cable (replaced wireless pad)
+255,Fast Charger - Pro,Mobile Accessories,MATCHED,/product-images/demo-104.webp,DummyJSON CDN,Demo product asset (local),Wall charger adapter & cable (replaced wireless pad)
+256,Fast Charger - Standard,Mobile Accessories,MATCHED,/product-images/demo-104.webp,DummyJSON CDN,Demo product asset (local),Wall charger adapter & cable (replaced wireless pad)
+257,Fast Charger - Basic,Mobile Accessories,MATCHED,/product-images/demo-104.webp,DummyJSON CDN,Demo product asset (local),Wall charger adapter & cable (replaced wireless pad)
+258,USB Cable - Ultra,Mobile Accessories,MATCHED,/product-images/macc-usb-cable.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided USB-C cable
+259,USB Cable - Premium,Mobile Accessories,MATCHED,/product-images/macc-usb-cable.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided USB-C cable
+260,USB Cable - Pro,Mobile Accessories,MATCHED,/product-images/macc-usb-cable.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided USB-C cable
+261,USB Cable - Standard,Mobile Accessories,MATCHED,/product-images/macc-usb-cable.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided USB-C cable
+262,USB Cable - Basic,Mobile Accessories,MATCHED,/product-images/macc-usb-cable.jpg,Generated Studio Photo,Original asset (full reuse),Clean white-bg braided USB-C cable
+263,Power Bank - Ultra,Mobile Accessories,MATCHED,/product-images/demo-105.webp,DummyJSON CDN,Demo product asset (local),Portable MagSafe battery pack power bank
+264,Power Bank - Premium,Mobile Accessories,MATCHED,/product-images/demo-105.webp,DummyJSON CDN,Demo product asset (local),Portable MagSafe battery pack power bank
+265,Power Bank - Pro,Mobile Accessories,MATCHED,/product-images/demo-105.webp,DummyJSON CDN,Demo product asset (local),Portable MagSafe battery pack power bank
+266,Power Bank - Standard,Mobile Accessories,MATCHED,/product-images/demo-105.webp,DummyJSON CDN,Demo product asset (local),Portable MagSafe battery pack power bank
+267,Power Bank - Basic,Mobile Accessories,MATCHED,/product-images/demo-105.webp,DummyJSON CDN,Demo product asset (local),Portable MagSafe battery pack power bank
+268,Wireless Earbuds - Ultra,Mobile Accessories,PRESERVED,/product-images/demo-100.webp,DummyJSON CDN,Demo product asset (local),Preserved white TWS wireless earbuds
+269,Wireless Earbuds - Premium,Mobile Accessories,PRESERVED,/product-images/demo-100.webp,DummyJSON CDN,Demo product asset (local),Preserved white TWS wireless earbuds
+270,Wireless Earbuds - Pro,Mobile Accessories,PRESERVED,/product-images/demo-100.webp,DummyJSON CDN,Demo product asset (local),Preserved white TWS wireless earbuds
+271,Wireless Earbuds - Standard,Mobile Accessories,MATCHED,/product-images/demo-107.webp,DummyJSON CDN,Demo product asset (local),Wireless earphones neckband (Beats Flex)
+272,Wireless Earbuds - Basic,Mobile Accessories,MATCHED,/product-images/demo-107.webp,DummyJSON CDN,Demo product asset (local),Wireless earphones neckband (Beats Flex)
+273,Bluetooth Headphones - Ultra,Mobile Accessories,MATCHED,/product-images/demo-101.webp,DummyJSON CDN,Demo product asset (local),Over-ear silver wireless headphones
+274,Bluetooth Headphones - Premium,Mobile Accessories,MATCHED,/product-images/demo-101.webp,DummyJSON CDN,Demo product asset (local),Over-ear silver wireless headphones
+275,Bluetooth Headphones - Pro,Mobile Accessories,MATCHED,/product-images/demo-101.webp,DummyJSON CDN,Demo product asset (local),Over-ear silver wireless headphones
+276,Bluetooth Headphones - Standard,Mobile Accessories,MATCHED,/product-images/demo-101.webp,DummyJSON CDN,Demo product asset (local),Over-ear silver wireless headphones
+277,Bluetooth Headphones - Basic,Mobile Accessories,MATCHED,/product-images/demo-101.webp,DummyJSON CDN,Demo product asset (local),Over-ear silver wireless headphones
+278,Mobile Case - Ultra,Mobile Accessories,MATCHED,/product-images/demo-108.webp,DummyJSON CDN,Demo product asset (local),Silicone protective smartphone case
+279,Mobile Case - Premium,Mobile Accessories,MATCHED,/product-images/demo-108.webp,DummyJSON CDN,Demo product asset (local),Silicone protective smartphone case
+280,Mobile Case - Pro,Mobile Accessories,MATCHED,/product-images/demo-108.webp,DummyJSON CDN,Demo product asset (local),Silicone protective smartphone case
+281,Mobile Case - Standard,Mobile Accessories,MATCHED,/product-images/demo-108.webp,DummyJSON CDN,Demo product asset (local),Silicone protective smartphone case
+282,Mobile Case - Basic,Mobile Accessories,MATCHED,/product-images/demo-108.webp,DummyJSON CDN,Demo product asset (local),Silicone protective smartphone case
+283,Screen Protector - Ultra,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+284,Screen Protector - Premium,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+285,Screen Protector - Pro,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+286,Screen Protector - Standard,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+287,Screen Protector - Basic,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+288,Bluetooth Speaker - Ultra,Mobile Accessories,MATCHED,/product-images/demo-99.webp,DummyJSON CDN,Demo product asset (local),Cylindrical wireless smart speaker
+289,Bluetooth Speaker - Premium,Mobile Accessories,MATCHED,/product-images/demo-103.webp,DummyJSON CDN,Demo product asset (local),Compact spherical wireless speaker
+290,Bluetooth Speaker - Pro,Mobile Accessories,MATCHED,/product-images/demo-99.webp,DummyJSON CDN,Demo product asset (local),Cylindrical wireless smart speaker
+291,Bluetooth Speaker - Standard,Mobile Accessories,MATCHED,/product-images/demo-103.webp,DummyJSON CDN,Demo product asset (local),Compact spherical wireless speaker
+292,Bluetooth Speaker - Basic,Mobile Accessories,MATCHED,/product-images/demo-99.webp,DummyJSON CDN,Demo product asset (local),Cylindrical wireless smart speaker
+293,Mobile Stand - Ultra,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+294,Mobile Stand - Premium,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+295,Mobile Stand - Pro,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+296,Mobile Stand - Standard,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+297,Mobile Stand - Basic,Mobile Accessories,UNMATCHED,,,,Image generation quota exhausted; needs dedicated clean product photo
+298,Wireless Charging Pad - Ultra,Mobile Accessories,PRESERVED,/product-images/demo-102.webp,DummyJSON CDN,Demo product asset (local),Preserved white wireless charging pad
+299,Wireless Charging Pad - Premium,Mobile Accessories,PRESERVED,/product-images/demo-102.webp,DummyJSON CDN,Demo product asset (local),Preserved white wireless charging pad
+300,Wireless Charging Pad - Pro,Mobile Accessories,PRESERVED,/product-images/demo-102.webp,DummyJSON CDN,Demo product asset (local),Preserved white wireless charging pad
+301,Wireless Charging Pad - Standard,Mobile Accessories,PRESERVED,/product-images/demo-102.webp,DummyJSON CDN,Demo product asset (local),Preserved white wireless charging pad
+302,Wireless Charging Pad - Basic,Mobile Accessories,PRESERVED,/product-images/demo-102.webp,DummyJSON CDN,Demo product asset (local),Preserved white wireless charging pad

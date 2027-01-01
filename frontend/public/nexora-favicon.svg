@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Nexora">
+  <style>
+    .bg { fill: #111827; }
+    .fg { stroke: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #ffffff; }
+      .fg { stroke: #111827; }
+    }
+  </style>
+  <rect class="bg" width="64" height="64" rx="14"/>
+  <!-- Minimalist shopping bag handle -->
+  <path class="fg" d="M23 22v-3a9 9 0 0 1 18 0v3" fill="none" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Minimalist shopping bag outline -->
+  <rect class="fg" x="14" y="21" width="36" height="31" rx="6" fill="none" stroke-width="3.4"/>
+  <!-- Integrated geometric N -->
+  <path class="fg" d="M24 44V29l16 15V29" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

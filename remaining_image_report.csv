@@ -1,0 +1,151 @@
+﻿product_id,product_name,demo_image_product,source_or_error
+127,Wallet - Modern,,No match or download stopped
+128,Wallet - Luxury,,No match or download stopped
+129,Wallet - Sport,,No match or download stopped
+130,Wallet - Premium,,No match or download stopped
+131,Wallet - Classic,,No match or download stopped
+132,Sunglasses - Modern,Sunglasses,https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp
+133,Sunglasses - Luxury,Sunglasses,https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp
+134,Sunglasses - Sport,Sunglasses,https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp
+135,Sunglasses - Premium,Sunglasses,https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp
+136,Sunglasses - Classic,Sunglasses,https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp
+137,Wrist Watch - Modern,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+138,Wrist Watch - Luxury,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+139,Wrist Watch - Sport,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+140,Wrist Watch - Premium,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+141,Wrist Watch - Classic,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+142,Backpack - Modern,White Faux Leather Backpack,https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp
+143,Backpack - Luxury,White Faux Leather Backpack,https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp
+144,Backpack - Sport,White Faux Leather Backpack,https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp
+145,Backpack - Premium,White Faux Leather Backpack,https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp
+146,Backpack - Classic,White Faux Leather Backpack,https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp
+147,Belt - Modern,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+148,Belt - Luxury,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+149,Belt - Sport,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+150,Belt - Premium,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+151,Belt - Classic,Brown Leather Belt Watch,https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp
+152,Cap - Modern,Silver Pot With Glass Cap,https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp
+153,Cap - Luxury,Silver Pot With Glass Cap,https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp
+154,Cap - Sport,Silver Pot With Glass Cap,https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp
+155,Cap - Premium,Silver Pot With Glass Cap,https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp
+156,Cap - Classic,Silver Pot With Glass Cap,https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp
+157,Bracelet - Modern,,No match or download stopped
+158,Bracelet - Luxury,,No match or download stopped
+159,Bracelet - Sport,,No match or download stopped
+160,Bracelet - Premium,,No match or download stopped
+161,Bracelet - Classic,,No match or download stopped
+162,Perfume - Modern,,No match or download stopped
+163,Perfume - Luxury,,No match or download stopped
+164,Perfume - Sport,,No match or download stopped
+165,Perfume - Premium,,No match or download stopped
+166,Perfume - Classic,,No match or download stopped
+167,Travel Bag - Modern,,No match or download stopped
+168,Travel Bag - Luxury,,No match or download stopped
+169,Travel Bag - Sport,,No match or download stopped
+170,Travel Bag - Premium,,No match or download stopped
+171,Travel Bag - Classic,,No match or download stopped
+172,Keychain - Modern,,No match or download stopped
+173,Keychain - Luxury,,No match or download stopped
+174,Keychain - Sport,,No match or download stopped
+175,Keychain - Premium,,No match or download stopped
+176,Keychain - Classic,,No match or download stopped
+190,iPhone 16 Pro - Green,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+191,iPhone 16 Pro - Silver,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+192,iPhone 16 Pro - Blue,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+193,iPhone 16 Pro - White,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+194,iPhone 16 Pro - Black,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+195,Samsung Galaxy S25 - Green,Samsung Galaxy S7,https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp
+196,Samsung Galaxy S25 - Silver,Samsung Galaxy S7,https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp
+197,Samsung Galaxy S25 - Blue,Samsung Galaxy S7,https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp
+198,Samsung Galaxy S25 - White,Samsung Galaxy S7,https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp
+199,Samsung Galaxy S25 - Black,Samsung Galaxy S7,https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp
+200,OnePlus 13R - Green,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+201,OnePlus 13R - Silver,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+202,OnePlus 13R - Blue,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+203,OnePlus 13R - White,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+204,OnePlus 13R - Black,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+205,Google Pixel 9 Pro - Green,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+206,Google Pixel 9 Pro - Silver,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+207,Google Pixel 9 Pro - Blue,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+208,Google Pixel 9 Pro - White,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+209,Google Pixel 9 Pro - Black,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+210,Redmi Note 14 Pro - Green,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+211,Redmi Note 14 Pro - Silver,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+212,Redmi Note 14 Pro - Blue,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+213,Redmi Note 14 Pro - White,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+214,Redmi Note 14 Pro - Black,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+215,Vivo V50 Pro - Green,Vivo S1,https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp
+216,Vivo V50 Pro - Silver,Vivo S1,https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp
+217,Vivo V50 Pro - Blue,Vivo S1,https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp
+218,Vivo V50 Pro - White,Vivo S1,https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp
+219,Vivo V50 Pro - Black,Vivo S1,https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp
+220,OPPO Find X8 - Green,Oppo A57,https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp
+221,OPPO Find X8 - Silver,Oppo A57,https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp
+222,OPPO Find X8 - Blue,Oppo A57,https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp
+223,OPPO Find X8 - White,Oppo A57,https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp
+224,OPPO Find X8 - Black,Oppo A57,https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp
+225,Realme GT 7 Pro - Green,Realme C35,https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp
+226,Realme GT 7 Pro - Silver,Realme C35,https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp
+227,Realme GT 7 Pro - Blue,Realme C35,https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp
+228,Realme GT 7 Pro - White,Realme C35,https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp
+229,Realme GT 7 Pro - Black,Realme C35,https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp
+230,Motorola Edge 50 Pro - Green,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+231,Motorola Edge 50 Pro - Silver,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+232,Motorola Edge 50 Pro - Blue,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+233,Motorola Edge 50 Pro - White,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+234,Motorola Edge 50 Pro - Black,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+235,Nothing Phone 2a - Green,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+236,Nothing Phone 2a - Silver,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+237,Nothing Phone 2a - Blue,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+238,Nothing Phone 2a - White,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+239,Nothing Phone 2a - Black,iPhone 5s,https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp
+253,Fast Charger - Ultra,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp
+254,Fast Charger - Premium,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp
+255,Fast Charger - Pro,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp
+256,Fast Charger - Standard,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp
+257,Fast Charger - Basic,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp
+258,USB Cable - Ultra,,No match or download stopped
+259,USB Cable - Premium,,No match or download stopped
+260,USB Cable - Pro,,No match or download stopped
+261,USB Cable - Standard,,No match or download stopped
+262,USB Cable - Basic,,No match or download stopped
+263,Power Bank - Ultra,,No match or download stopped
+264,Power Bank - Premium,,No match or download stopped
+265,Power Bank - Pro,,No match or download stopped
+266,Power Bank - Standard,,No match or download stopped
+267,Power Bank - Basic,,No match or download stopped
+268,Wireless Earbuds - Ultra,Apple Airpods,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp
+269,Wireless Earbuds - Premium,Apple Airpods,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp
+270,Wireless Earbuds - Pro,Apple Airpods,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp
+271,Wireless Earbuds - Standard,Apple Airpods,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp
+272,Wireless Earbuds - Basic,Apple Airpods,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp
+273,Bluetooth Headphones - Ultra,,No match or download stopped
+274,Bluetooth Headphones - Premium,,No match or download stopped
+275,Bluetooth Headphones - Pro,,No match or download stopped
+276,Bluetooth Headphones - Standard,,No match or download stopped
+277,Bluetooth Headphones - Basic,,No match or download stopped
+278,Mobile Case - Ultra,,No match or download stopped
+279,Mobile Case - Premium,,No match or download stopped
+280,Mobile Case - Pro,,No match or download stopped
+281,Mobile Case - Standard,,No match or download stopped
+282,Mobile Case - Basic,,No match or download stopped
+283,Screen Protector - Ultra,,No match or download stopped
+284,Screen Protector - Premium,,No match or download stopped
+285,Screen Protector - Pro,,No match or download stopped
+286,Screen Protector - Standard,,No match or download stopped
+287,Screen Protector - Basic,,No match or download stopped
+288,Bluetooth Speaker - Ultra,,No match or download stopped
+289,Bluetooth Speaker - Premium,,No match or download stopped
+290,Bluetooth Speaker - Pro,,No match or download stopped
+291,Bluetooth Speaker - Standard,,No match or download stopped
+292,Bluetooth Speaker - Basic,,No match or download stopped
+293,Mobile Stand - Ultra,,No match or download stopped
+294,Mobile Stand - Premium,,No match or download stopped
+295,Mobile Stand - Pro,,No match or download stopped
+296,Mobile Stand - Standard,,No match or download stopped
+297,Mobile Stand - Basic,,No match or download stopped
+298,Wireless Charging Pad - Ultra,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp
+299,Wireless Charging Pad - Premium,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp
+300,Wireless Charging Pad - Pro,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp
+301,Wireless Charging Pad - Standard,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp
+302,Wireless Charging Pad - Basic,Apple Airpower Wireless Charger,https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp

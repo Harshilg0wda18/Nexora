@@ -1,0 +1,634 @@
+﻿product_id,category,brand,subcategory,name,image_url,status,share_count
+127,Accessories,,Wallet,Wallet - Modern,/product-images/acc-wallet.jpg,DUPLICATE_SHARED,6
+128,Accessories,,Wallet,Wallet - Luxury,/product-images/acc-wallet.jpg,DUPLICATE_SHARED,6
+129,Accessories,,Wallet,Wallet - Sport,/product-images/acc-wallet.jpg,DUPLICATE_SHARED,6
+130,Accessories,,Wallet,Wallet - Premium,/product-images/acc-wallet.jpg,DUPLICATE_SHARED,6
+131,Accessories,,Wallet,Wallet - Classic,/product-images/acc-wallet.jpg,DUPLICATE_SHARED,6
+132,Accessories,,Sunglasses,Sunglasses - Modern,/product-images/demo-154.webp,DUPLICATE_SHARED,2
+133,Accessories,,Sunglasses,Sunglasses - Luxury,/product-images/demo-155.webp,DUPLICATE_SHARED,3
+134,Accessories,,Sunglasses,Sunglasses - Sport,/product-images/demo-156.webp,DUPLICATE_SHARED,2
+135,Accessories,,Sunglasses,Sunglasses - Premium,/product-images/demo-155.webp,DUPLICATE_SHARED,3
+136,Accessories,,Sunglasses,Sunglasses - Classic,/product-images/demo-158.webp,DUPLICATE_SHARED,2
+137,Accessories,,Wrist Watch,Wrist Watch - Modern,/product-images/demo-94.webp,DUPLICATE_SHARED,2
+138,Accessories,,Wrist Watch,Wrist Watch - Luxury,/product-images/demo-97.webp,DUPLICATE_SHARED,2
+139,Accessories,,Wrist Watch,Wrist Watch - Sport,/product-images/demo-98.webp,DUPLICATE_SHARED,2
+140,Accessories,,Wrist Watch,Wrist Watch - Premium,/product-images/demo-96.webp,DUPLICATE_SHARED,2
+141,Accessories,,Wrist Watch,Wrist Watch - Classic,/product-images/demo-93.webp,DUPLICATE_SHARED,2
+142,Accessories,,Backpack,Backpack - Modern,/product-images/demo-175.webp,DUPLICATE_SHARED,6
+143,Accessories,,Backpack,Backpack - Luxury,/product-images/demo-175.webp,DUPLICATE_SHARED,6
+144,Accessories,,Backpack,Backpack - Sport,/product-images/demo-175.webp,DUPLICATE_SHARED,6
+145,Accessories,,Backpack,Backpack - Premium,/product-images/demo-175.webp,DUPLICATE_SHARED,6
+146,Accessories,,Backpack,Backpack - Classic,/product-images/demo-175.webp,DUPLICATE_SHARED,6
+147,Accessories,,Belt,Belt - Modern,,MISSING,0
+148,Accessories,,Belt,Belt - Luxury,,MISSING,0
+149,Accessories,,Belt,Belt - Sport,,MISSING,0
+150,Accessories,,Belt,Belt - Premium,,MISSING,0
+151,Accessories,,Belt,Belt - Classic,,MISSING,0
+152,Accessories,,Cap,Cap - Modern,/product-images/acc-cap.jpg,DUPLICATE_SHARED,6
+153,Accessories,,Cap,Cap - Luxury,/product-images/acc-cap.jpg,DUPLICATE_SHARED,6
+154,Accessories,,Cap,Cap - Sport,/product-images/acc-cap.jpg,DUPLICATE_SHARED,6
+155,Accessories,,Cap,Cap - Premium,/product-images/acc-cap.jpg,DUPLICATE_SHARED,6
+156,Accessories,,Cap,Cap - Classic,/product-images/acc-cap.jpg,DUPLICATE_SHARED,6
+157,Accessories,,Bracelet,Bracelet - Modern,/product-images/acc-bracelet.jpg,DUPLICATE_SHARED,6
+158,Accessories,,Bracelet,Bracelet - Luxury,/product-images/acc-bracelet.jpg,DUPLICATE_SHARED,6
+159,Accessories,,Bracelet,Bracelet - Sport,/product-images/acc-bracelet.jpg,DUPLICATE_SHARED,6
+160,Accessories,,Bracelet,Bracelet - Premium,/product-images/acc-bracelet.jpg,DUPLICATE_SHARED,6
+161,Accessories,,Bracelet,Bracelet - Classic,/product-images/acc-bracelet.jpg,DUPLICATE_SHARED,6
+162,Accessories,,Perfume,Perfume - Modern,/product-images/demo-6.webp,DUPLICATE_SHARED,2
+163,Accessories,,Perfume,Perfume - Luxury,/product-images/demo-7.webp,DUPLICATE_SHARED,2
+164,Accessories,,Perfume,Perfume - Sport,/product-images/demo-9.webp,DUPLICATE_SHARED,2
+165,Accessories,,Perfume,Perfume - Premium,/product-images/demo-8.webp,DUPLICATE_SHARED,2
+166,Accessories,,Perfume,Perfume - Classic,/product-images/demo-10.webp,DUPLICATE_SHARED,2
+167,Accessories,,Travel Bag,Travel Bag - Modern,/product-images/acc-travel-bag.jpg,DUPLICATE_SHARED,6
+168,Accessories,,Travel Bag,Travel Bag - Luxury,/product-images/acc-travel-bag.jpg,DUPLICATE_SHARED,6
+169,Accessories,,Travel Bag,Travel Bag - Sport,/product-images/acc-travel-bag.jpg,DUPLICATE_SHARED,6
+170,Accessories,,Travel Bag,Travel Bag - Premium,/product-images/acc-travel-bag.jpg,DUPLICATE_SHARED,6
+171,Accessories,,Travel Bag,Travel Bag - Classic,/product-images/acc-travel-bag.jpg,DUPLICATE_SHARED,6
+172,Accessories,,Keychain,Keychain - Modern,/product-images/acc-keychain.jpg,DUPLICATE_SHARED,6
+173,Accessories,,Keychain,Keychain - Luxury,/product-images/acc-keychain.jpg,DUPLICATE_SHARED,6
+174,Accessories,,Keychain,Keychain - Sport,/product-images/acc-keychain.jpg,DUPLICATE_SHARED,6
+175,Accessories,,Keychain,Keychain - Premium,/product-images/acc-keychain.jpg,DUPLICATE_SHARED,6
+176,Accessories,,Keychain,Keychain - Classic,/product-images/acc-keychain.jpg,DUPLICATE_SHARED,6
+440,Beauty and skincare,CeraVe,Cleansers,CeraVe Foaming Facial Cleanser 236ml,,MISSING,0
+441,Beauty and skincare,Cetaphil,Cleansers,Cetaphil Gentle Skin Cleanser 500ml,,MISSING,0
+442,Beauty and skincare,Minimalist,Serums,Minimalist Niacinamide 10% Face Serum 30ml,,MISSING,0
+443,Beauty and skincare,The Derma Co,Serums,The Derma Co 10% Vitamin C Serum 30ml,,MISSING,0
+444,Beauty and skincare,Neutrogena,Moisturizers,Neutrogena Hydro Boost Water Gel 50g,,MISSING,0
+445,Beauty and skincare,Pond's,Moisturizers,Pond's Super Light Gel Moisturizer 200ml,,MISSING,0
+446,Beauty and skincare,La Roche-Posay,Sunscreens,La Roche-Posay Anthelios SPF 50+ 50ml,,MISSING,0
+447,Beauty and skincare,Aqualogica,Sunscreens,Aqualogica Glow+ Dewy Sunscreen SPF 50,,MISSING,0
+448,Beauty and skincare,L'Oreal,Haircare,L'Oreal Paris Total Repair 5 Shampoo 650ml,,MISSING,0
+449,Beauty and skincare,Mamaearth,Haircare,Mamaearth Onion Hair Oil 250ml,,MISSING,0
+450,Beauty and skincare,Tresemme,Haircare,Tresemme Keratin Smooth Conditioner 335ml,,MISSING,0
+451,Beauty and skincare,Maybelline,Makeup,Maybelline Lash Sensational Mascara,/product-images/dj-1.webp,UNIQUE_MAPPED,1
+452,Beauty and skincare,Lakme,Makeup,Lakme 9to5 Matte Primer + Lipstick Duo,/product-images/dj-4.webp,UNIQUE_MAPPED,1
+453,Beauty and skincare,Biotique,Face Masks,Biotique Bio Fruit Depigmentation Pack 75g,,MISSING,0
+454,Beauty and skincare,Vaseline,Body Care,Vaseline Healthy Bright Body Lotion 400ml,/product-images/dj-120.webp,UNIQUE_MAPPED,1
+455,Beauty and skincare,Himalaya,Cleansers,Himalaya Purifying Neem Face Wash 300ml,,MISSING,0
+680,Beauty and skincare,Lakme,Makeup,Lakme Absolute Skin Natural Mousse Foundation,,MISSING,0
+681,Beauty and skincare,Maybelline,Makeup,Maybelline Fit Me Matte+Poreless Foundation,,MISSING,0
+682,Beauty and skincare,Garnier,Cleansers,Garnier Bright Complete Vitamin C Face Wash,,MISSING,0
+683,Beauty and skincare,Plum,Moisturizers,Plum Green Tea Renewed Clarity Night Gel,,MISSING,0
+684,Beauty and skincare,Nykaa Cosmetics,Makeup,Nykaa Cosmetics Matte to Last Liquid Lipstick,,MISSING,0
+685,Beauty and skincare,L'Oreal Paris,Serums,L'Oreal Paris Revitalift Hyaluronic Serum 30ml,,MISSING,0
+686,Beauty and skincare,Dove,Haircare,Dove Intense Repair Hair Mask 300ml,,MISSING,0
+687,Beauty and skincare,Mamaearth,Cleansers,Mamaearth Ubtan Face Wash with Turmeric 150ml,,MISSING,0
+554,Books and stationery,Penguin,Non-Fiction,Atomic Habits by James Clear,,MISSING,0
+555,Books and stationery,Jaico,Non-Fiction,The Psychology of Money by Morgan Housel,,MISSING,0
+556,Books and stationery,Penguin,Non-Fiction,Ikigai: Japanese Secret to a Long Life,,MISSING,0
+557,Books and stationery,Grand Central,Non-Fiction,Deep Work by Cal Newport,,MISSING,0
+558,Books and stationery,HarperCollins,Fiction,The Alchemist by Paulo Coelho,,MISSING,0
+559,Books and stationery,Arrow,Fiction,To Kill a Mockingbird by Harper Lee,,MISSING,0
+560,Books and stationery,Vintage,Non-Fiction,Sapiens by Yuval Noah Harari,,MISSING,0
+561,Books and stationery,Classmate,Notebooks,Classmate Pulse Spiral Notebook Pack of 6,,MISSING,0
+562,Books and stationery,Moleskine,Notebooks,Moleskine Classic Ruled Hardcover,,MISSING,0
+563,Books and stationery,Parker,Pens & Markers,Parker Vector Matte Black Rollerball Pen,,MISSING,0
+564,Books and stationery,Pilot,Pens & Markers,Pilot V7 Liquid Ink Pens Pack of 3,,MISSING,0
+565,Books and stationery,Faber-Castell,Art Supplies,Faber-Castell Connector Sketch Pens 25,,MISSING,0
+566,Books and stationery,3M Post-it,Desk Organizers,Post-it Super Sticky Notes Cube 400,,MISSING,0
+567,Books and stationery,Casio,Calculators,Casio FX-991CW Scientific Calculator,,MISSING,0
+568,Books and stationery,Kabeer,Desk Organizers,Kabeer 7-Slot Mesh Metal Desk Organizer,,MISSING,0
+569,Books and stationery,Camlin,Art Supplies,Camlin Kokuyo Camel Acrylic Color Set 12,,MISSING,0
+618,Daily essentials,Colgate,Oral Care,Colgate Total Advanced Toothpaste 300g,,MISSING,0
+619,Daily essentials,Oral-B,Oral Care,Oral-B CrossAction Soft Toothbrush 4 Pack,,MISSING,0
+620,Daily essentials,Listerine,Oral Care,Listerine Cool Mint Mouthwash 500ml,,MISSING,0
+621,Daily essentials,Dettol,Bath & Soaps,Dettol Original Bath Soap 4x125g,,MISSING,0
+622,Daily essentials,Dove,Bath & Soaps,Dove Cream Beauty Bath Bar Pack of 4,,MISSING,0
+623,Daily essentials,Pears,Bath & Soaps,Pears Pure & Gentle Glycerine Soap 4 Pack,,MISSING,0
+624,Daily essentials,Origami,Paper Products,Origami Kitchen Paper Towels 4 Rolls,,MISSING,0
+625,Daily essentials,Kleenex,Paper Products,Kleenex Soft Facial Tissue Box 3 Pack,/product-images/dj-41.webp,UNIQUE_MAPPED,1
+626,Daily essentials,Duracell,Batteries,Duracell Ultra AA Batteries Pack of 8,,MISSING,0
+627,Daily essentials,Eveready,Batteries,Eveready AAA Alkaline Batteries Pack of 8,,MISSING,0
+628,Daily essentials,Philips,LED Bulbs,Philips 9W Cool Daylight LED Bulb 4 Pack,,MISSING,0
+629,Daily essentials,Hindalco,Kitchen Wrap,Freshwrapp Aluminium Foil Roll 72m,,MISSING,0
+630,Daily essentials,Glad,Kitchen Wrap,Glad Cling Wrap Food Storage 30m,,MISSING,0
+631,Daily essentials,Presto,Waste Bags,Presto Drawstring Trash Bags 90 Count,,MISSING,0
+632,Daily essentials,All Out,Home Care,All Out Ultra Mosquito Repellent Kit,,MISSING,0
+633,Daily essentials,Bajaj,Everyday Care,Bajaj Almond Drops Hair Oil 300ml,,MISSING,0
+424,Detergents and cleaning supplies,Surf Excel,Laundry Detergent,Surf Excel Matic Front Load Liquid 2L,,MISSING,0
+425,Detergents and cleaning supplies,Surf Excel,Laundry Detergent,Surf Excel Easy Wash Powder 5kg,,MISSING,0
+426,Detergents and cleaning supplies,Ariel,Laundry Detergent,Ariel Complete Detergent Powder 4kg,,MISSING,0
+427,Detergents and cleaning supplies,Tide,Laundry Detergent,Tide Double Power Lemon Powder 4kg,,MISSING,0
+428,Detergents and cleaning supplies,Comfort,Fabric Care,Comfort After Wash Fabric Conditioner 2L,,MISSING,0
+429,Detergents and cleaning supplies,Vanish,Fabric Care,Vanish Oxi Action Stain Remover 800ml,,MISSING,0
+430,Detergents and cleaning supplies,Vim,Dishwash,Vim Dishwash Lemon Gel Refill 2L,,MISSING,0
+431,Detergents and cleaning supplies,Pril,Dishwash,Pril Tamarind Shine Dishwash Liquid 750ml,,MISSING,0
+432,Detergents and cleaning supplies,Finish,Dishwash,Finish All-in-One Dishwasher Tabs 60 Pack,,MISSING,0
+433,Detergents and cleaning supplies,Lizol,Floor Cleaners,Lizol Citrus Disinfectant Floor Cleaner 2L,,MISSING,0
+434,Detergents and cleaning supplies,Harpic,Bathroom Cleaners,Harpic Power Plus Toilet Cleaner 2x1L,,MISSING,0
+435,Detergents and cleaning supplies,Colin,Surface Sprays,Colin Glass & Surface Cleaner Spray 1L,,MISSING,0
+436,Detergents and cleaning supplies,Mr. Muscle,Surface Sprays,Mr. Muscle Kitchen Degreaser Spray 500ml,,MISSING,0
+437,Detergents and cleaning supplies,Scotch-Brite,Cleaning Tools,Scotch-Brite Heavy Duty Scrub Pad 6 Pack,,MISSING,0
+438,Detergents and cleaning supplies,Gala,Cleaning Tools,Gala Microfiber Spin Mop Bucket Set,,MISSING,0
+439,Detergents and cleaning supplies,Odonil,Air Fresheners,Odonil Lavender Room Freshener Spray 220ml,,MISSING,0
+354,Electronics and laptops,Apple,Laptops,Apple MacBook Air M3 13.6-inch 256GB,,MISSING,0
+355,Electronics and laptops,HP,Laptops,HP Pavilion 15 Core i5 13th Gen 16GB/512GB,,MISSING,0
+356,Electronics and laptops,Dell,Laptops,Dell Inspiron 14 Ryzen 5 16GB/512GB SSD,,MISSING,0
+357,Electronics and laptops,Lenovo,Laptops,Lenovo IdeaPad Gaming 3 RTX 3050 16GB,,MISSING,0
+358,Electronics and laptops,ASUS,Laptops,ASUS Vivobook 16 OLED Core i7 16GB/1TB,,MISSING,0
+359,Electronics and laptops,Samsung,Smart TVs,Samsung 43-inch Crystal 4K UHD Smart TV,,MISSING,0
+360,Electronics and laptops,LG,Smart TVs,LG 55-inch 4K WebOS OLED Smart TV,,MISSING,0
+361,Electronics and laptops,LG,Monitors,LG UltraGear 27-inch QHD 165Hz Monitor,,MISSING,0
+362,Electronics and laptops,Dell,Monitors,Dell P2422H 24-inch FHD IPS Monitor,,MISSING,0
+363,Electronics and laptops,Sony,Audio Systems,Sony WH-1000XM5 Wireless ANC Headphones,/product-images/demo-101.webp,DUPLICATE_SHARED,6
+364,Electronics and laptops,JBL,Audio Systems,JBL Cinema SB271 2.1 Channel Soundbar,,MISSING,0
+365,Electronics and laptops,Amazon,Audio Systems,Amazon Echo Plus Smart Home Speaker,/product-images/demo-99.webp,DUPLICATE_SHARED,5
+366,Electronics and laptops,Apple,Audio Systems,Apple HomePod Mini Compact Speaker,/product-images/demo-103.webp,DUPLICATE_SHARED,3
+367,Electronics and laptops,Logitech,Keyboards & Mice,Logitech MX Master 3S Wireless Mouse,,MISSING,0
+368,Electronics and laptops,Keychron,Keyboards & Mice,Keychron K2 V2 Mechanical Keyboard,,MISSING,0
+369,Electronics and laptops,Samsung,Storage Drives,Samsung T7 Shield 1TB Portable SSD,,MISSING,0
+370,Electronics and laptops,Canon,Cameras,Canon EOS R50 Mirrorless Camera Kit,,MISSING,0
+371,Electronics and laptops,TP-Link,Networking,TP-Link Archer AX23 Wi-Fi 6 Router,,MISSING,0
+672,Electronics and laptops,Acer,Laptops,Acer Aspire Lite Core i5 12th Gen 16GB,,MISSING,0
+673,Electronics and laptops,Acer,Laptops,Acer Nitro V Gaming RTX 4050 16GB/512GB,,MISSING,0
+674,Electronics and laptops,HP,Laptops,HP Victus 15 Ryzen 7 16GB/512GB RTX 3050,,MISSING,0
+675,Electronics and laptops,Lenovo,Laptops,Lenovo ThinkPad E14 Gen 5 Core i5 16GB,,MISSING,0
+676,Electronics and laptops,Dell,Laptops,Dell XPS 13 Intel Core Ultra 7 16GB/512GB,/product-images/dj-82.webp,UNIQUE_MAPPED,1
+677,Electronics and laptops,ASUS,Laptops,ASUS ROG Zephyrus G14 OLED 16GB/1TB,,MISSING,0
+678,Electronics and laptops,Apple,Smartwatches,Apple Watch SE (2nd Gen) GPS 44mm,,MISSING,0
+679,Electronics and laptops,Samsung,Smartwatches,Samsung Galaxy Watch6 44mm Bluetooth,,MISSING,0
+586,Footwear,Nike,Running Shoes,Nike Revolution 7 Running Shoes,,MISSING,0
+587,Footwear,Adidas,Running Shoes,Adidas Ultrabounce Sports Sneakers,,MISSING,0
+588,Footwear,ASICS,Running Shoes,ASICS Gel-Contend 8 Running Shoes,,MISSING,0
+589,Footwear,Campus,Running Shoes,Campus Running Knit Lace-Up Shoes,,MISSING,0
+590,Footwear,Puma,Casual Sneakers,Puma Smash v2 Leather Sneakers,/product-images/dj-90.webp,UNIQUE_MAPPED,1
+591,Footwear,Red Tape,Casual Sneakers,Red Tape White Minimalist Sneakers,,MISSING,0
+592,Footwear,Converse,Casual Sneakers,Converse Chuck Taylor High-Top Canvas,,MISSING,0
+593,Footwear,Woodland,Outdoor Boots,Woodland Camel Nubuck Outdoor Boots,,MISSING,0
+594,Footwear,Bata,Formal Shoes,Bata Men's Black Derby Formal Shoes,,MISSING,0
+595,Footwear,Clarks,Loafers,Clarks Tan Slip-On Leather Loafers,,MISSING,0
+596,Footwear,Hush Puppies,Formal Shoes,Hush Puppies Men's Oxford Dress Shoes,,MISSING,0
+597,Footwear,Crocs,Clogs,Crocs Classic Lightweight Clogs,,MISSING,0
+598,Footwear,Sparx,Sandals & Floaters,Sparx Men's Velcro Sports Sandals,,MISSING,0
+599,Footwear,Skechers,Walking Shoes,Skechers Go Walk Slip-On Shoes,,MISSING,0
+600,Footwear,Liberty,Women's Footwear,Liberty Women's Cushioned Wedge Sandals,,MISSING,0
+601,Footwear,Bata,Women's Footwear,Bata Women's Ballet Flat Slip-Ons,,MISSING,0
+506,Furniture,Green Soul,Office Chairs,Green Soul Monster Ergonomic Chair,,MISSING,0
+507,Furniture,Cellbell,Office Chairs,Cellbell Desire Mesh Office Chair,/product-images/dj-14.webp,UNIQUE_MAPPED,1
+508,Furniture,Wakefit,Mattresses,Wakefit Orthopedic Memory Foam Mattress,,MISSING,0
+509,Furniture,Sleepyhead,Mattresses,Sleepyhead Original 3-Layer Foam Mattress,,MISSING,0
+510,Furniture,IKEA,Study Desks,IKEA LINNMON / ADILS Study Desk 120cm,,MISSING,0
+511,Furniture,Pepperfry,Study Desks,Pepperfry Foldable Wall Laptop Table,,MISSING,0
+512,Furniture,Solimo,Bookshelves,Solimo Engineered Wood 5-Tier Bookshelf,,MISSING,0
+513,Furniture,Urban Ladder,Coffee Tables,Urban Ladder Sheesham Coffee Table,,MISSING,0
+514,Furniture,Nilkamal,Storage Racks,Nilkamal 4-Shelf Plastic Storage Rack,,MISSING,0
+515,Furniture,DeckUp,TV Units,DeckUp Engineered Wood TV Console,,MISSING,0
+516,Furniture,Godrej Interio,Wardrobes,Godrej Interio 2-Door Steel Wardrobe,,MISSING,0
+517,Furniture,Sleepwell,Beds,Sleepwell Folding Guest Mattress Bed,/product-images/dj-11.webp,UNIQUE_MAPPED,1
+518,Furniture,Royaloak,Sofas,Royaloak Fabric 3-Seater Sofa,/product-images/dj-12.webp,UNIQUE_MAPPED,1
+519,Furniture,Home Centre,Dining,Home Centre Solid Wood Dining Set (4-Seat),,MISSING,0
+520,Furniture,Solimo,Storage Racks,Solimo Shoe Rack Cabinet 12 Pairs,,MISSING,0
+521,Furniture,IKEA,Shelving,IKEA LACK Floating Wall Shelf Set,,MISSING,0
+388,"Grocery, rice and pulses",India Gate,Basmati Rice,India Gate Feast Rozzana Basmati Rice 5kg,/product-images/dj-38.webp,UNIQUE_MAPPED,1
+389,"Grocery, rice and pulses",Daawat,Basmati Rice,Daawat Traditional Basmati Rice 5kg,,MISSING,0
+390,"Grocery, rice and pulses",24 Mantra,Everyday Rice,24 Mantra Sona Masoori Raw Rice 10kg,,MISSING,0
+391,"Grocery, rice and pulses",Aashirvaad,Atta & Flour,Aashirvaad Shudh Chakki Wheat Atta 10kg,,MISSING,0
+392,"Grocery, rice and pulses",Pillsbury,Atta & Flour,Pillsbury Multigrain Healthy Atta 5kg,,MISSING,0
+393,"Grocery, rice and pulses",Fortune,Atta & Flour,Fortune Besan Chana Flour 1kg,,MISSING,0
+394,"Grocery, rice and pulses",Tata Sampann,Dal & Pulses,Tata Sampann Unpolished Toor Dal 1kg,,MISSING,0
+395,"Grocery, rice and pulses",Tata Sampann,Dal & Pulses,Tata Sampann Unpolished Chana Dal 1kg,,MISSING,0
+396,"Grocery, rice and pulses",Organic Tattva,Dal & Pulses,Organic Tattva Yellow Moong Dal 1kg,,MISSING,0
+397,"Grocery, rice and pulses",Tata Sampann,Dal & Pulses,Rajma Chitra Unpolished Kidney Beans 1kg,,MISSING,0
+398,"Grocery, rice and pulses",Fortune,Cooking Oil,Fortune Sunlite Refined Sunflower Oil 5L,/product-images/dj-20.webp,UNIQUE_MAPPED,1
+399,"Grocery, rice and pulses",Saffola,Cooking Oil,Saffola Gold Blended Edible Oil 5L,,MISSING,0
+400,"Grocery, rice and pulses",Borges,Cooking Oil,Borges Extra Virgin Olive Oil 1L Tin,,MISSING,0
+401,"Grocery, rice and pulses",Amul,Ghee & Fats,Amul Pure Cow Ghee 1L Tin,,MISSING,0
+402,"Grocery, rice and pulses",Tata,Sugar & Salt,Tata Salt Iodized Vacuum Evaporated 1kg,,MISSING,0
+403,"Grocery, rice and pulses",Everest,Spices & Masala,Everest Kashmiri Lal Chilli Powder 200g,,MISSING,0
+404,"Grocery, rice and pulses",MDH,Spices & Masala,MDH Garam Masala Spice Blend 100g,,MISSING,0
+405,"Grocery, rice and pulses",Madhur,Sugar & Salt,Madhur Pure Hygienic Refined Sugar 5kg,,MISSING,0
+522,Hardware and power tools,Bosch,Drill Machines,Bosch GSB 500W 10mm Impact Drill Kit,,MISSING,0
+523,Hardware and power tools,Black+Decker,Drill Machines,Black+Decker 12V Cordless Drill Driver,,MISSING,0
+524,Hardware and power tools,Stanley,Hand Tool Kits,Stanley 69-Piece Home Hand Tool Kit,,MISSING,0
+525,Hardware and power tools,Taparia,Wrenches,Taparia 12-Piece Ring Spanner Set,,MISSING,0
+526,Hardware and power tools,Taparia,Screwdrivers,Taparia 8-Piece Insulated Screwdriver Set,,MISSING,0
+527,Hardware and power tools,Black+Decker,Screwdrivers,Black+Decker 3.6V Cordless Screwdriver,,MISSING,0
+528,Hardware and power tools,Bosch,Power Saws,Bosch GWS 600 Angle Grinder 100mm,,MISSING,0
+529,Hardware and power tools,Freemans,Measuring Tools,Freemans 5m Lockable Measuring Tape,,MISSING,0
+530,Hardware and power tools,Bosch,Measuring Tools,Bosch GLM 40 Laser Distance Measurer,,MISSING,0
+531,Hardware and power tools,Stanley,Measuring Tools,Stanley Spirit Level Aluminum 30cm,,MISSING,0
+532,Hardware and power tools,3M,Adhesives,3M Heavy-Duty Mounting Tape 5m,,MISSING,0
+533,Hardware and power tools,Pidilite,Adhesives,Pidilite Fevicol SH Wood Adhesive 1kg,,MISSING,0
+534,Hardware and power tools,WD-40,Lubricants,WD-40 Multi-Use Maintenance Spray 420ml,,MISSING,0
+535,Hardware and power tools,Stanley,Safety Gear,Stanley Cut-Resistant Work Gloves (2 Pairs),,MISSING,0
+536,Hardware and power tools,Godrej,Locks,Godrej Heavy-Duty Brass Padlock 60mm,,MISSING,0
+537,Hardware and power tools,Philips,Electrical,Philips 10m Heavy-Duty Extension Reel,,MISSING,0
+634,Health and hygiene,Dettol,Hand Sanitizers,Dettol Instant Hand Sanitizer 500ml,,MISSING,0
+635,Health and hygiene,Lifebuoy,Hand Hygiene,Lifebuoy Total 10 Handwash Refill 1.5L,,MISSING,0
+636,Health and hygiene,Savlon,First Aid,Savlon Antiseptic Disinfectant Liquid 1L,,MISSING,0
+637,Health and hygiene,Band-Aid,First Aid,Band-Aid Washproof Adhesive Strips 100,,MISSING,0
+638,Health and hygiene,Omron,Thermometers,Omron Digital Forehead/Oral Thermometer,,MISSING,0
+639,Health and hygiene,Omron,BP Monitors,Omron HEM-7120 Automatic BP Monitor,,MISSING,0
+640,Health and hygiene,Dr Trust,Monitoring Devices,Dr Trust Pulse Oximeter Fingertip,,MISSING,0
+641,Health and hygiene,3M,Masks,3M N95 Particulate Respirator Mask 5 Pack,,MISSING,0
+642,Health and hygiene,Whisper,Feminine Hygiene,Whisper Ultra Clean Sanitary Pads XL 44,,MISSING,0
+643,Health and hygiene,Carefree,Feminine Hygiene,Carefree Breathable Panty Liners 40 Pack,,MISSING,0
+644,Health and hygiene,HealthKart,Supplements,HealthKart HK Vitals Multivitamin 60,,MISSING,0
+645,Health and hygiene,Carbamide Forte,Supplements,Carbamide Forte Vitamin D3 + K2 120 Tabs,,MISSING,0
+646,Health and hygiene,Volini,First Aid,Volini Pain Relief Spray 100g,,MISSING,0
+647,Health and hygiene,Hansaplast,First Aid,Hansaplast Cotton Crepe Bandage 8cm,,MISSING,0
+648,Health and hygiene,Sterillium,Hand Sanitizers,Sterillium Alcohol Hand Rub 500ml Pump,,MISSING,0
+649,Health and hygiene,Himalaya,Hand Hygiene,Himalaya PureHands Wipes 50 Count,,MISSING,0
+472,Home and kitchen,Philips,Air Fryers,Philips Viva 4.1L Digital Air Fryer,,MISSING,0
+473,Home and kitchen,Prestige,Mixer Grinders,Prestige Iris 750W 4-Jar Mixer Grinder,,MISSING,0
+474,Home and kitchen,Sujata,Mixer Grinders,Sujata Dynamix 900W Mixer Grinder,,MISSING,0
+475,Home and kitchen,Prestige,Electric Kettles,Prestige PKOSS 1.5L Electric Kettle,,MISSING,0
+476,Home and kitchen,Philips,Induction Cooktops,Philips 2000W Digital Induction Cooktop,,MISSING,0
+477,Home and kitchen,Morphy Richards,Toasters,Morphy Richards 2-Slice Pop-Up Toaster,,MISSING,0
+478,Home and kitchen,Borosil,OTGs,Borosil Prima 42L Oven Toaster Griller,,MISSING,0
+479,Home and kitchen,Prestige,Cookware,Prestige 5L Svachh Pressure Cooker,,MISSING,0
+480,Home and kitchen,Hawkins,Cookware,Hawkins Futura Non-Stick Dosa Tawa 28cm,,MISSING,0
+481,Home and kitchen,Wonderchef,Blenders,Wonderchef Nutri-Blend 400W Blender,/product-images/dj-51.webp,UNIQUE_MAPPED,1
+482,Home and kitchen,Milton,Storage & Flasks,Milton Thermosteel Flip Lid Flask 1L,,MISSING,0
+483,Home and kitchen,Cello,Kitchen Storage,Cello Checkers 18-Piece Storage Jar Set,,MISSING,0
+484,Home and kitchen,Signoraware,Kitchen Storage,Signoraware Borosilicate Glass Lunch Box,/product-images/dj-65.webp,UNIQUE_MAPPED,1
+485,Home and kitchen,Solimo,Dining,Solimo Ceramic Coffee Mug Set of 6,,MISSING,0
+486,Home and kitchen,Philips,Home Decor,Philips Hue White Ambiance Table Lamp,/product-images/dj-47.webp,UNIQUE_MAPPED,1
+487,Home and kitchen,Ajanta,Home Decor,Ajanta Silent Sweep Wall Clock 12-inch,,MISSING,0
+488,Home and kitchen,Story@Home,Home Decor,Story@Home Blackout Curtains Set of 2,,MISSING,0
+489,Home and kitchen,Ugaoo,Home Decor,Ugaoo Ceramic Indoor Planter Set of 3,/product-images/dj-46.webp,UNIQUE_MAPPED,1
+490,Home appliances,Dyson,Vacuum Cleaners,Dyson V8 Absolute Cordless Vacuum,,MISSING,0
+491,Home appliances,Philips,Vacuum Cleaners,Philips PowerPro Bagless Vacuum Cleaner,,MISSING,0
+492,Home appliances,Philips,Irons,Philips Dry Iron GC1905 1440W,,MISSING,0
+493,Home appliances,Tefal,Irons,Tefal Steam Iron FV2838 2400W,,MISSING,0
+494,Home appliances,Honeywell,Air Purifiers,Honeywell Air Touch V2 Air Purifier,,MISSING,0
+495,Home appliances,Kent,Water Purifiers,Kent Grand Plus RO + UV Water Purifier,,MISSING,0
+496,Home appliances,Eureka Forbes,Water Purifiers,Aquaguard Aura RO+UV+Copper Purifier,,MISSING,0
+497,Home appliances,Crompton,Fans,Crompton SilentPro BLDC Ceiling Fan,,MISSING,0
+498,Home appliances,Havells,Fans,Havells Swing Pedestal Fan 400mm,,MISSING,0
+499,Home appliances,Bajaj,Air Coolers,Bajaj PMH 25 DLX 24L Air Cooler,,MISSING,0
+500,Home appliances,Bosch,Washing Machines,Bosch 7kg Front Load Washing Machine,,MISSING,0
+501,Home appliances,IFB,Microwaves,IFB 25L Convection Microwave Oven,/product-images/dj-66.webp,UNIQUE_MAPPED,1
+502,Home appliances,LG,Refrigerators,LG 260L Frost-Free Double Door Fridge,,MISSING,0
+503,Home appliances,Racold,Water Heaters,Racold Eterno Pro 15L Water Heater,,MISSING,0
+504,Home appliances,Voltas,Air Conditioners,Voltas 1.5 Ton 3-Star Inverter Split AC,,MISSING,0
+505,Home appliances,Usha,Utility Appliances,Usha Stitch Magic Portable Sewing Machine,,MISSING,0
+538,Kids and toys,LEGO,Building Blocks,LEGO Classic Creative Brick Box 484 pcs,,MISSING,0
+539,Kids and toys,LEGO,Building Blocks,LEGO Technic Pull-Back Race Car,,MISSING,0
+540,Kids and toys,Hot Wheels,Die-Cast Cars,Hot Wheels 10-Car Die-Cast Gift Pack,,MISSING,0
+541,Kids and toys,Hasbro,Board Games,Hasbro Monopoly Classic Board Game,,MISSING,0
+542,Kids and toys,Funskool,Board Games,Funskool Scrabble Original Word Game,,MISSING,0
+543,Kids and toys,Mattel,Card Games,Mattel Uno Classic Card Game,,MISSING,0
+544,Kids and toys,Rubik's,Puzzles,Rubik's 3x3 Speed Cube Original,,MISSING,0
+545,Kids and toys,Skillmatics,Educational Toys,Skillmatics Science & Space Flash Cards,,MISSING,0
+546,Kids and toys,Smartivity,Educational Toys,Smartivity Hydraulic Crane DIY Kit,,MISSING,0
+547,Kids and toys,Barbie,Dolls,Barbie Dreamtopia Princess Fashion Doll,,MISSING,0
+548,Kids and toys,Dimpy,Soft Toys,Dimpy Stuff Plush Teddy Bear 45cm,,MISSING,0
+549,Kids and toys,Intex,Outdoor Toys,Intex Inflatable Backyard Pool 5ft,,MISSING,0
+550,Kids and toys,R for Rabbit,Ride-Ons,R for Rabbit Kick Scooter with LED Wheels,,MISSING,0
+551,Kids and toys,Fisher-Price,Toddler Toys,Fisher-Price Rock-a-Stack Infant Toy,,MISSING,0
+552,Kids and toys,Crayola,Arts & Crafts,Crayola Washable Super Tips Markers 20,,MISSING,0
+553,Kids and toys,TechRC,RC Toys,Remote Control 1:16 Off-Road Monster Truck,,MISSING,0
+334,Men's and women's fashion,Allen Solly,Casual Shirts,Allen Solly Royal Blue Oxford Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+335,Men's and women's fashion,Raymond,Formal Shirts,Raymond Pure White Poplin Formal Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+336,Men's and women's fashion,Van Heusen,Formal Shirts,Van Heusen Jet Black Slim Formal Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+337,Men's and women's fashion,Louis Philippe,Formal Shirts,Louis Philippe Maroon Twill Formal Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+338,Men's and women's fashion,Peter England,Formal Shirts,Peter England Emerald Green Formal Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+339,Men's and women's fashion,Levis,Formal Trousers,Levis Charcoal Pleated Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+340,Men's and women's fashion,Wrangler,Relaxed Fit Pants,Wrangler Khaki Relaxed Cotton Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+341,Men's and women's fashion,US Polo,Cargo Pants,US Polo Olive Utility Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+342,Men's and women's fashion,Mufti,Cotton Chinos,Mufti Washed Stretch Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+343,Men's and women's fashion,Roadster,T-Shirts,Roadster Men's Solid Crew T-Shirt Duo,,MISSING,0
+344,Men's and women's fashion,Jack & Jones,Jeans,Jack & Jones Indigo Slim Tapered Jeans,,MISSING,0
+345,Men's and women's fashion,Fabindia,Kurtas & Ethnic,Fabindia Handloom Cotton Straight Kurta,,MISSING,0
+346,Men's and women's fashion,Jockey,Winter Wear,Jockey Men's Brushed Fleece Zip Hoodie,,MISSING,0
+347,Men's and women's fashion,Marks & Spencer,Formal Wear,Marks & Spencer Tailored Navy Blazer,,MISSING,0
+348,Men's and women's fashion,W,Women's Ethnic,W for Woman Floral Printed Cotton Kurti,,MISSING,0
+349,Men's and women's fashion,Biba,Women's Ethnic,Biba Women's Festive Anarkali Kurta Set,,MISSING,0
+350,Men's and women's fashion,Vero Moda,Women's Western,Vero Moda Women's High-Rise Mom Jeans,,MISSING,0
+351,Men's and women's fashion,ONLY,Women's Western,ONLY Women's Pleated Midi Wrap Dress,,MISSING,0
+352,Men's and women's fashion,H&M,Winter Wear,H&M Women's Ribbed Knit Cardigan,,MISSING,0
+353,Men's and women's fashion,Soch,Sarees & Kurtis,Soch Women's Kanjeevaram Blend Saree,,MISSING,0
+694,Men's and women's fashion,H&M,Casual Shirts,H&M Relaxed Fit Cotton Poplin Shirt White,,MISSING,0
+695,Men's and women's fashion,H&M,Women's Western,H&M Women's Ribbed Cotton Crew T-Shirt,,MISSING,0
+696,Men's and women's fashion,Nike,Activewear,Nike Dri-FIT Men's Training T-Shirt,,MISSING,0
+697,Men's and women's fashion,Adidas,Activewear,Adidas Essentials 3-Stripes Track Pants,,MISSING,0
+698,Men's and women's fashion,Puma,Winter Wear,Puma Essentials Fleece Pullover Hoodie,,MISSING,0
+253,Mobile Accessories,,Fast Charger,Fast Charger - Ultra,/product-images/demo-104.webp,DUPLICATE_SHARED,7
+254,Mobile Accessories,,Fast Charger,Fast Charger - Premium,/product-images/demo-104.webp,DUPLICATE_SHARED,7
+255,Mobile Accessories,,Fast Charger,Fast Charger - Pro,/product-images/demo-104.webp,DUPLICATE_SHARED,7
+256,Mobile Accessories,,Fast Charger,Fast Charger - Standard,/product-images/demo-104.webp,DUPLICATE_SHARED,7
+257,Mobile Accessories,,Fast Charger,Fast Charger - Basic,/product-images/demo-104.webp,DUPLICATE_SHARED,7
+258,Mobile Accessories,,USB Cable,USB Cable - Ultra,/product-images/macc-usb-cable.jpg,DUPLICATE_SHARED,7
+259,Mobile Accessories,,USB Cable,USB Cable - Premium,/product-images/macc-usb-cable.jpg,DUPLICATE_SHARED,7
+260,Mobile Accessories,,USB Cable,USB Cable - Pro,/product-images/macc-usb-cable.jpg,DUPLICATE_SHARED,7
+261,Mobile Accessories,,USB Cable,USB Cable - Standard,/product-images/macc-usb-cable.jpg,DUPLICATE_SHARED,7
+262,Mobile Accessories,,USB Cable,USB Cable - Basic,/product-images/macc-usb-cable.jpg,DUPLICATE_SHARED,7
+263,Mobile Accessories,,Power Bank,Power Bank - Ultra,/product-images/demo-105.webp,DUPLICATE_SHARED,6
+264,Mobile Accessories,,Power Bank,Power Bank - Premium,/product-images/demo-105.webp,DUPLICATE_SHARED,6
+265,Mobile Accessories,,Power Bank,Power Bank - Pro,/product-images/demo-105.webp,DUPLICATE_SHARED,6
+266,Mobile Accessories,,Power Bank,Power Bank - Standard,/product-images/demo-105.webp,DUPLICATE_SHARED,6
+267,Mobile Accessories,,Power Bank,Power Bank - Basic,/product-images/demo-105.webp,DUPLICATE_SHARED,6
+268,Mobile Accessories,,Wireless Earbuds,Wireless Earbuds - Ultra,/product-images/demo-100.webp,DUPLICATE_SHARED,5
+269,Mobile Accessories,,Wireless Earbuds,Wireless Earbuds - Premium,/product-images/demo-100.webp,DUPLICATE_SHARED,5
+270,Mobile Accessories,,Wireless Earbuds,Wireless Earbuds - Pro,/product-images/demo-100.webp,DUPLICATE_SHARED,5
+271,Mobile Accessories,,Wireless Earbuds,Wireless Earbuds - Standard,/product-images/demo-107.webp,DUPLICATE_SHARED,3
+272,Mobile Accessories,,Wireless Earbuds,Wireless Earbuds - Basic,/product-images/demo-107.webp,DUPLICATE_SHARED,3
+273,Mobile Accessories,,Bluetooth Headphones,Bluetooth Headphones - Ultra,/product-images/demo-101.webp,DUPLICATE_SHARED,6
+274,Mobile Accessories,,Bluetooth Headphones,Bluetooth Headphones - Premium,/product-images/demo-101.webp,DUPLICATE_SHARED,6
+275,Mobile Accessories,,Bluetooth Headphones,Bluetooth Headphones - Pro,/product-images/demo-101.webp,DUPLICATE_SHARED,6
+276,Mobile Accessories,,Bluetooth Headphones,Bluetooth Headphones - Standard,/product-images/demo-101.webp,DUPLICATE_SHARED,6
+277,Mobile Accessories,,Bluetooth Headphones,Bluetooth Headphones - Basic,/product-images/demo-101.webp,DUPLICATE_SHARED,6
+278,Mobile Accessories,,Mobile Case,Mobile Case - Ultra,/product-images/demo-108.webp,DUPLICATE_SHARED,6
+279,Mobile Accessories,,Mobile Case,Mobile Case - Premium,/product-images/demo-108.webp,DUPLICATE_SHARED,6
+280,Mobile Accessories,,Mobile Case,Mobile Case - Pro,/product-images/demo-108.webp,DUPLICATE_SHARED,6
+281,Mobile Accessories,,Mobile Case,Mobile Case - Standard,/product-images/demo-108.webp,DUPLICATE_SHARED,6
+282,Mobile Accessories,,Mobile Case,Mobile Case - Basic,/product-images/demo-108.webp,DUPLICATE_SHARED,6
+283,Mobile Accessories,,Screen Protector,Screen Protector - Ultra,,MISSING,0
+284,Mobile Accessories,,Screen Protector,Screen Protector - Premium,,MISSING,0
+285,Mobile Accessories,,Screen Protector,Screen Protector - Pro,,MISSING,0
+286,Mobile Accessories,,Screen Protector,Screen Protector - Standard,,MISSING,0
+287,Mobile Accessories,,Screen Protector,Screen Protector - Basic,,MISSING,0
+288,Mobile Accessories,,Bluetooth Speaker,Bluetooth Speaker - Ultra,/product-images/demo-99.webp,DUPLICATE_SHARED,5
+289,Mobile Accessories,,Bluetooth Speaker,Bluetooth Speaker - Premium,/product-images/demo-103.webp,DUPLICATE_SHARED,3
+290,Mobile Accessories,,Bluetooth Speaker,Bluetooth Speaker - Pro,/product-images/demo-99.webp,DUPLICATE_SHARED,5
+291,Mobile Accessories,,Bluetooth Speaker,Bluetooth Speaker - Standard,/product-images/demo-103.webp,DUPLICATE_SHARED,3
+292,Mobile Accessories,,Bluetooth Speaker,Bluetooth Speaker - Basic,/product-images/demo-99.webp,DUPLICATE_SHARED,5
+293,Mobile Accessories,,Mobile Stand,Mobile Stand - Ultra,,MISSING,0
+294,Mobile Accessories,,Mobile Stand,Mobile Stand - Premium,,MISSING,0
+295,Mobile Accessories,,Mobile Stand,Mobile Stand - Pro,,MISSING,0
+296,Mobile Accessories,,Mobile Stand,Mobile Stand - Standard,,MISSING,0
+297,Mobile Accessories,,Mobile Stand,Mobile Stand - Basic,,MISSING,0
+298,Mobile Accessories,,Wireless Charging Pad,Wireless Charging Pad - Ultra,/product-images/demo-102.webp,DUPLICATE_SHARED,7
+299,Mobile Accessories,,Wireless Charging Pad,Wireless Charging Pad - Premium,/product-images/demo-102.webp,DUPLICATE_SHARED,7
+300,Mobile Accessories,,Wireless Charging Pad,Wireless Charging Pad - Pro,/product-images/demo-102.webp,DUPLICATE_SHARED,7
+301,Mobile Accessories,,Wireless Charging Pad,Wireless Charging Pad - Standard,/product-images/demo-102.webp,DUPLICATE_SHARED,7
+302,Mobile Accessories,,Wireless Charging Pad,Wireless Charging Pad - Basic,/product-images/demo-102.webp,DUPLICATE_SHARED,7
+372,Mobile Accessories,Anker,Fast Charger,Anker 65W GaN Dual-Port USB-C Charger,/product-images/demo-104.webp,DUPLICATE_SHARED,7
+373,Mobile Accessories,Samsung,Fast Charger,Samsung 25W Super Fast Travel Adapter,/product-images/demo-104.webp,DUPLICATE_SHARED,7
+374,Mobile Accessories,Belkin,USB Cable,Belkin Braided USB-C to USB-C Cable 2m,/product-images/macc-usb-cable.jpg,DUPLICATE_SHARED,7
+375,Mobile Accessories,Portronics,USB Cable,Portronics Konnect L 65W Fast USB-C Cable,/product-images/macc-usb-cable.jpg,DUPLICATE_SHARED,7
+376,Mobile Accessories,Xiaomi,Power Bank,Mi 20000mAh 33W SonicCharge Power Bank,/product-images/demo-105.webp,DUPLICATE_SHARED,6
+377,Mobile Accessories,Ambrane,Power Bank,Ambrane 10000mAh Slim Pocket Power Bank,,MISSING,0
+378,Mobile Accessories,Apple,Wireless Charging Pad,Apple MagSafe Wireless Charging Puck,/product-images/demo-102.webp,DUPLICATE_SHARED,7
+379,Mobile Accessories,Sony,Wireless Earbuds,Sony WF-C700N ANC True Wireless Earbuds,/product-images/demo-100.webp,DUPLICATE_SHARED,5
+380,Mobile Accessories,Beats,Wireless Earbuds,Beats Flex Wireless Neckband Earphones,/product-images/demo-107.webp,DUPLICATE_SHARED,3
+381,Mobile Accessories,boAt,Wireless Earbuds,boAt Airdopes 141 True Wireless Earbuds,/product-images/demo-100.webp,DUPLICATE_SHARED,5
+382,Mobile Accessories,JBL,Bluetooth Speaker,JBL Flip 6 Waterproof Bluetooth Speaker,/product-images/demo-99.webp,DUPLICATE_SHARED,5
+383,Mobile Accessories,Spigen,Mobile Case,Spigen Mag Armor Matte Phone Case,/product-images/demo-108.webp,DUPLICATE_SHARED,6
+384,Mobile Accessories,ESR,Screen Protector,ESR 3-Pack Tempered Glass Screen Guard,,MISSING,0
+385,Mobile Accessories,Portronics,Mobile Stand,Portronics Adjustable Aluminum Phone Stand,,MISSING,0
+386,Mobile Accessories,Anker,Wireless Charging Pad,Anker 3-in-1 Foldable Travel Charging Pad,/product-images/demo-102.webp,DUPLICATE_SHARED,7
+387,Mobile Accessories,Logitech,Content Gear,Logitech Bluetooth Selfie Ring Light Tripod,,MISSING,0
+662,Mobile Accessories,Apple,Wireless Earbuds,Apple AirPods Pro (2nd Gen) USB-C,,MISSING,0
+663,Mobile Accessories,Samsung,Wireless Earbuds,Samsung Galaxy Buds3 Pro Silver,,MISSING,0
+664,Mobile Accessories,OPPO,Wireless Earbuds,OPPO Enco Air3 Pro Wireless Earbuds,,MISSING,0
+665,Mobile Accessories,OnePlus,Wireless Earbuds,OnePlus Buds 3 Metallic Gray,,MISSING,0
+666,Mobile Accessories,Noise,Wireless Earbuds,Noise Buds VS104 Pro TWS Earbuds,,MISSING,0
+667,Mobile Accessories,Boult,Wireless Earbuds,Boult Audio Z40 Pro TWS Earbuds,,MISSING,0
+668,Mobile Accessories,Realme,Wireless Earbuds,Realme Buds Air 6 Pro Glacier Silver,,MISSING,0
+669,Mobile Accessories,Zebronics,Bluetooth Headphones,Zebronics Zeb-Duke Wireless Headphones,,MISSING,0
+670,Mobile Accessories,Sennheiser,Bluetooth Headphones,Sennheiser Momentum 4 Wireless Headphones,,MISSING,0
+671,Mobile Accessories,boAt,Bluetooth Headphones,boAt Rockerz 450 Pro Wireless Headphones,,MISSING,0
+190,Mobiles,Apple,Smartphones,iPhone 16 Pro - Natural Titanium,,MISSING,0
+191,Mobiles,Apple,Smartphones,iPhone 16 Pro - Desert Titanium,,MISSING,0
+192,Mobiles,Apple,Smartphones,iPhone 16 Pro - Black Titanium (256GB),,MISSING,0
+193,Mobiles,Apple,Smartphones,iPhone 16 Pro - White Titanium,,MISSING,0
+194,Mobiles,Apple,Smartphones,iPhone 16 Pro - Black Titanium,,MISSING,0
+195,Mobiles,Samsung,Smartphones,Samsung Galaxy S25 - Green,,MISSING,0
+196,Mobiles,Samsung,Smartphones,Samsung Galaxy S25 - Silver,,MISSING,0
+197,Mobiles,Samsung,Smartphones,Samsung Galaxy S25 - Blue,,MISSING,0
+198,Mobiles,Samsung,Smartphones,Samsung Galaxy S25 - White,,MISSING,0
+199,Mobiles,Samsung,Smartphones,Samsung Galaxy S25 - Black,,MISSING,0
+200,Mobiles,OnePlus,Smartphones,OnePlus 13R - Green,,MISSING,0
+201,Mobiles,OnePlus,Smartphones,OnePlus 13R - Silver,,MISSING,0
+202,Mobiles,OnePlus,Smartphones,OnePlus 13R - Blue,,MISSING,0
+203,Mobiles,OnePlus,Smartphones,OnePlus 13R - White,,MISSING,0
+204,Mobiles,OnePlus,Smartphones,OnePlus 13R - Black,,MISSING,0
+205,Mobiles,Google,Smartphones,Google Pixel 9 Pro - Green,,MISSING,0
+206,Mobiles,Google,Smartphones,Google Pixel 9 Pro - Silver,,MISSING,0
+207,Mobiles,Google,Smartphones,Google Pixel 9 Pro - Blue,,MISSING,0
+208,Mobiles,Google,Smartphones,Google Pixel 9 Pro - White,,MISSING,0
+209,Mobiles,Google,Smartphones,Google Pixel 9 Pro - Black,,MISSING,0
+210,Mobiles,Redmi,Smartphones,Redmi Note 14 Pro - Green,,MISSING,0
+211,Mobiles,Redmi,Smartphones,Redmi Note 14 Pro - Silver,,MISSING,0
+212,Mobiles,Redmi,Smartphones,Redmi Note 14 Pro - Blue,,MISSING,0
+213,Mobiles,Redmi,Smartphones,Redmi Note 14 Pro - White,,MISSING,0
+214,Mobiles,Redmi,Smartphones,Redmi Note 14 Pro - Black,,MISSING,0
+215,Mobiles,Vivo,Smartphones,Vivo V50 Pro - Green,,MISSING,0
+216,Mobiles,Vivo,Smartphones,Vivo V50 Pro - Silver,,MISSING,0
+217,Mobiles,Vivo,Smartphones,Vivo V50 Pro - Blue,,MISSING,0
+218,Mobiles,Vivo,Smartphones,Vivo V50 Pro - White,,MISSING,0
+219,Mobiles,Vivo,Smartphones,Vivo V50 Pro - Black,,MISSING,0
+220,Mobiles,OPPO,Smartphones,OPPO Find X8 - Green,,MISSING,0
+221,Mobiles,OPPO,Smartphones,OPPO Find X8 - Silver,,MISSING,0
+222,Mobiles,OPPO,Smartphones,OPPO Find X8 - Blue,,MISSING,0
+223,Mobiles,OPPO,Smartphones,OPPO Find X8 - White,,MISSING,0
+224,Mobiles,OPPO,Smartphones,OPPO Find X8 - Black,,MISSING,0
+225,Mobiles,Realme,Smartphones,Realme GT 7 Pro - Green,,MISSING,0
+226,Mobiles,Realme,Smartphones,Realme GT 7 Pro - Silver,,MISSING,0
+227,Mobiles,Realme,Smartphones,Realme GT 7 Pro - Blue,,MISSING,0
+228,Mobiles,Realme,Smartphones,Realme GT 7 Pro - White,,MISSING,0
+229,Mobiles,Realme,Smartphones,Realme GT 7 Pro - Black,,MISSING,0
+230,Mobiles,Motorola,Smartphones,Motorola Edge 50 Pro - Green,,MISSING,0
+231,Mobiles,Motorola,Smartphones,Motorola Edge 50 Pro - Silver,,MISSING,0
+232,Mobiles,Motorola,Smartphones,Motorola Edge 50 Pro - Blue,,MISSING,0
+233,Mobiles,Motorola,Smartphones,Motorola Edge 50 Pro - White,,MISSING,0
+234,Mobiles,Motorola,Smartphones,Motorola Edge 50 Pro - Black,,MISSING,0
+235,Mobiles,Nothing,Smartphones,Nothing Phone 2a - Green,,MISSING,0
+236,Mobiles,Nothing,Smartphones,Nothing Phone 2a - Silver,,MISSING,0
+237,Mobiles,Nothing,Smartphones,Nothing Phone 2a - Blue,,MISSING,0
+238,Mobiles,Nothing,Smartphones,Nothing Phone 2a - White,,MISSING,0
+239,Mobiles,Nothing,Smartphones,Nothing Phone 2a - Black,,MISSING,0
+316,Mobiles and tablets,Samsung,Smartphones,Samsung Galaxy A55 5G 128GB,,MISSING,0
+317,Mobiles and tablets,Samsung,Smartphones,Samsung Galaxy A35 5G 128GB,,MISSING,0
+318,Mobiles and tablets,OnePlus,Smartphones,OnePlus Nord CE4 Lite 5G 128GB,,MISSING,0
+319,Mobiles and tablets,OnePlus,Smartphones,OnePlus Nord 4 5G 256GB,,MISSING,0
+320,Mobiles and tablets,Motorola,Smartphones,Motorola G85 5G 128GB Curved pOLED,,MISSING,0
+321,Mobiles and tablets,Redmi,Smartphones,Redmi Note 13 5G 128GB,,MISSING,0
+322,Mobiles and tablets,Redmi,Smartphones,Redmi 13 5G 128GB Dual Glass,,MISSING,0
+323,Mobiles and tablets,Realme,Smartphones,Realme Narzo 70 Turbo 5G 128GB,,MISSING,0
+324,Mobiles and tablets,Vivo,Smartphones,Vivo T3 5G 128GB,,MISSING,0
+325,Mobiles and tablets,iQOO,Smartphones,iQOO Z9s 5G 128GB,,MISSING,0
+326,Mobiles and tablets,Samsung,Tablets,Samsung Galaxy Tab S9 FE 10.9-inch Wi-Fi,,MISSING,0
+327,Mobiles and tablets,Apple,Tablets,Apple iPad 10th Gen 10.9-inch 64GB Wi-Fi,,MISSING,0
+328,Mobiles and tablets,Apple,Tablets,Apple iPad Air M2 11-inch 128GB,,MISSING,0
+329,Mobiles and tablets,Xiaomi,Tablets,Xiaomi Pad 6 11-inch 144Hz Tablet,,MISSING,0
+330,Mobiles and tablets,OnePlus,Tablets,OnePlus Pad Go 11.35-inch ReadFit,,MISSING,0
+331,Mobiles and tablets,Lenovo,Tablets,Lenovo Tab M11 with Pen 11-inch FHD,,MISSING,0
+332,Mobiles and tablets,Amazon,E-Readers,Amazon Kindle Paperwhite 11th Gen 16GB,,MISSING,0
+333,Mobiles and tablets,Nokia,Feature Phones,Nokia 2660 Flip 4G VoLTE Phone,,MISSING,0
+650,Mobiles and tablets,Apple,Smartphones,Apple iPhone 16 128GB Ultramarine,,MISSING,0
+651,Mobiles and tablets,Apple,Smartphones,Apple iPhone 15 128GB Black,,MISSING,0
+652,Mobiles and tablets,Samsung,Smartphones,Samsung Galaxy S24 FE 5G 128GB Graphite,,MISSING,0
+653,Mobiles and tablets,OnePlus,Smartphones,OnePlus 12R 5G 256GB Iron Gray,,MISSING,0
+654,Mobiles and tablets,OPPO,Smartphones,OPPO Reno 12 Pro 5G 256GB Sunset Gold,,MISSING,0
+655,Mobiles and tablets,OPPO,Smartphones,OPPO F27 Pro+ 5G 128GB Dusk Pink,,MISSING,0
+656,Mobiles and tablets,Vivo,Smartphones,Vivo V40 5G 256GB Ganges Blue,,MISSING,0
+657,Mobiles and tablets,Google,Smartphones,Google Pixel 8a 5G 128GB Obsidian,,MISSING,0
+658,Mobiles and tablets,Nothing,Smartphones,Nothing Phone (2a) Plus 5G 256GB Grey,,MISSING,0
+659,Mobiles and tablets,POCO,Smartphones,POCO F6 5G 256GB Titanium,,MISSING,0
+660,Mobiles and tablets,POCO,Smartphones,POCO X6 Pro 5G 256GB Spectre Black,,MISSING,0
+661,Mobiles and tablets,Honor,Smartphones,Honor 200 5G 256GB Moonlight White,,MISSING,0
+64,Pants,Levis,Relaxed Fit Pants,Levis Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+65,Pants,Levis,Formal Trousers,Levis Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+66,Pants,Levis,Cotton Chinos,Levis Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+67,Pants,Levis,Cargo Pants,Levis Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+68,Pants,Levis,Slim Fit Jeans,Levis Slim Fit Jeans,,MISSING,0
+69,Pants,Wrangler,Relaxed Fit Pants,Wrangler Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+70,Pants,Wrangler,Formal Trousers,Wrangler Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+71,Pants,Wrangler,Cotton Chinos,Wrangler Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+72,Pants,Wrangler,Cargo Pants,Wrangler Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+73,Pants,Wrangler,Slim Fit Jeans,Wrangler Slim Fit Jeans,,MISSING,0
+74,Pants,Lee,Relaxed Fit Pants,Lee Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+75,Pants,Lee,Formal Trousers,Lee Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+76,Pants,Lee,Cotton Chinos,Lee Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+77,Pants,Lee,Cargo Pants,Lee Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+78,Pants,Lee,Slim Fit Jeans,Lee Slim Fit Jeans,,MISSING,0
+79,Pants,Roadster,Relaxed Fit Pants,Roadster Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+80,Pants,Roadster,Formal Trousers,Roadster Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+81,Pants,Roadster,Cotton Chinos,Roadster Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+82,Pants,Roadster,Cargo Pants,Roadster Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+83,Pants,Roadster,Slim Fit Jeans,Roadster Slim Fit Jeans,,MISSING,0
+84,Pants,Pepe Jeans,Relaxed Fit Pants,Pepe Jeans Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+85,Pants,Pepe Jeans,Formal Trousers,Pepe Jeans Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+86,Pants,Pepe Jeans,Cotton Chinos,Pepe Jeans Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+87,Pants,Pepe Jeans,Cargo Pants,Pepe Jeans Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+88,Pants,Pepe Jeans,Slim Fit Jeans,Pepe Jeans Slim Fit Jeans,,MISSING,0
+89,Pants,Flying Machine,Relaxed Fit Pants,Flying Machine Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+90,Pants,Flying Machine,Formal Trousers,Flying Machine Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+91,Pants,Flying Machine,Cotton Chinos,Flying Machine Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+92,Pants,Flying Machine,Cargo Pants,Flying Machine Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+93,Pants,Flying Machine,Slim Fit Jeans,Flying Machine Slim Fit Jeans,,MISSING,0
+94,Pants,Allen Solly,Relaxed Fit Pants,Allen Solly Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+95,Pants,Allen Solly,Formal Trousers,Allen Solly Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+96,Pants,Allen Solly,Cotton Chinos,Allen Solly Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+97,Pants,Allen Solly,Cargo Pants,Allen Solly Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+98,Pants,Allen Solly,Slim Fit Jeans,Allen Solly Slim Fit Jeans,,MISSING,0
+99,Pants,Peter England,Relaxed Fit Pants,Peter England Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+100,Pants,Peter England,Formal Trousers,Peter England Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+101,Pants,Peter England,Cotton Chinos,Peter England Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+102,Pants,Peter England,Cargo Pants,Peter England Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+103,Pants,Peter England,Slim Fit Jeans,Peter England Slim Fit Jeans,,MISSING,0
+104,Pants,Mufti,Relaxed Fit Pants,Mufti Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+105,Pants,Mufti,Formal Trousers,Mufti Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+106,Pants,Mufti,Cotton Chinos,Mufti Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+107,Pants,Mufti,Cargo Pants,Mufti Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+108,Pants,Mufti,Slim Fit Jeans,Mufti Slim Fit Jeans,,MISSING,0
+109,Pants,US Polo,Relaxed Fit Pants,US Polo Relaxed Fit Pants,/product-images/pants-relaxed-fit.jpg,DUPLICATE_SHARED,11
+110,Pants,US Polo,Formal Trousers,US Polo Formal Trousers,/product-images/pants-formal-trousers.jpg,DUPLICATE_SHARED,11
+111,Pants,US Polo,Cotton Chinos,US Polo Cotton Chinos,/product-images/product-66.jpg,DUPLICATE_SHARED,11
+112,Pants,US Polo,Cargo Pants,US Polo Cargo Pants,/product-images/product-67.jpg,DUPLICATE_SHARED,11
+113,Pants,US Polo,Slim Fit Jeans,US Polo Slim Fit Jeans,,MISSING,0
+456,Perfumes and personal care,Calvin Klein,Eau de Toilette,Calvin Klein CK One Eau de Toilette 100ml,/product-images/demo-6.webp,DUPLICATE_SHARED,2
+457,Perfumes and personal care,Chanel,Eau de Parfum,Chanel Coco Noir Eau de Parfum 100ml,/product-images/demo-7.webp,DUPLICATE_SHARED,2
+458,Perfumes and personal care,Dior,Eau de Parfum,Dior J'adore Eau de Parfum 100ml,/product-images/demo-8.webp,DUPLICATE_SHARED,2
+459,Perfumes and personal care,Dolce & Gabbana,Eau de Parfum,Dolce & Gabbana Dolce Shine EDP 75ml,/product-images/demo-9.webp,DUPLICATE_SHARED,2
+460,Perfumes and personal care,Gucci,Eau de Parfum,Gucci Bloom Eau de Parfum 100ml,/product-images/demo-10.webp,DUPLICATE_SHARED,2
+461,Perfumes and personal care,Davidoff,Eau de Toilette,Davidoff Cool Water Men's EDT 125ml,,MISSING,0
+462,Perfumes and personal care,Titan Skinn,Eau de Parfum,Titan Skinn Raw Eau de Parfum 100ml,,MISSING,0
+463,Perfumes and personal care,Bella Vita,Eau de Parfum,Bella Vita CEO Man Eau de Parfum 100ml,,MISSING,0
+464,Perfumes and personal care,Nivea,Deodorants,Nivea Fresh Active Men's Deodorant 150ml,,MISSING,0
+465,Perfumes and personal care,Fogg,Deodorants,Fogg Master Napoleon Body Spray 150ml,,MISSING,0
+466,Perfumes and personal care,Victoria's Secret,Body Mists,Victoria's Secret Pure Seduction Mist 250ml,,MISSING,0
+467,Perfumes and personal care,Philips,Grooming,Philips Series 3000 Cordless Beard Trimmer,,MISSING,0
+468,Perfumes and personal care,Gillette,Grooming,Gillette Mach3 Turbo Razor + 4 Blades,,MISSING,0
+469,Perfumes and personal care,Nivea,Bath & Body,Nivea Cocoa Nourish Body Lotion 600ml,,MISSING,0
+470,Perfumes and personal care,The Body Shop,Bath & Body,The Body Shop Tea Tree Body Wash 250ml,,MISSING,0
+471,Perfumes and personal care,Plum,Bath & Body,Plum BodyLovin' Hawaiian Rumba Shower Gel,,MISSING,0
+1,Shirts,Peter England,Formal Shirts,Peter England Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+2,Shirts,Peter England,Formal Shirts,Peter England Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+3,Shirts,Peter England,Formal Shirts,Peter England Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+4,Shirts,Peter England,Formal Shirts,Peter England White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+5,Shirts,Peter England,Formal Shirts,Peter England Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+6,Shirts,Allen Solly,Formal Shirts,Allen Solly Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+7,Shirts,Allen Solly,Formal Shirts,Allen Solly Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+8,Shirts,Allen Solly,Formal Shirts,Allen Solly Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+9,Shirts,Allen Solly,Formal Shirts,Allen Solly White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+10,Shirts,Allen Solly,Formal Shirts,Allen Solly Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+11,Shirts,Van Heusen,Formal Shirts,Van Heusen Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+12,Shirts,Van Heusen,Formal Shirts,Van Heusen Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+13,Shirts,Van Heusen,Formal Shirts,Van Heusen Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+14,Shirts,Van Heusen,Formal Shirts,Van Heusen White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+15,Shirts,Van Heusen,Formal Shirts,Van Heusen Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+16,Shirts,Louis Philippe,Formal Shirts,Louis Philippe Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+17,Shirts,Louis Philippe,Formal Shirts,Louis Philippe Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+18,Shirts,Louis Philippe,Formal Shirts,Louis Philippe Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+19,Shirts,Louis Philippe,Formal Shirts,Louis Philippe White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+20,Shirts,Louis Philippe,Formal Shirts,Louis Philippe Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+21,Shirts,Roadster,Formal Shirts,Roadster Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+22,Shirts,Roadster,Formal Shirts,Roadster Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+23,Shirts,Roadster,Formal Shirts,Roadster Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+24,Shirts,Roadster,Formal Shirts,Roadster White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+25,Shirts,Roadster,Formal Shirts,Roadster Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+26,Shirts,US Polo,Formal Shirts,US Polo Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+27,Shirts,US Polo,Formal Shirts,US Polo Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+28,Shirts,US Polo,Formal Shirts,US Polo Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+29,Shirts,US Polo,Formal Shirts,US Polo White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+30,Shirts,US Polo,Formal Shirts,US Polo Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+31,Shirts,Levis,Formal Shirts,Levis Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+32,Shirts,Levis,Formal Shirts,Levis Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+33,Shirts,Levis,Formal Shirts,Levis Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+34,Shirts,Levis,Formal Shirts,Levis White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+35,Shirts,Levis,Formal Shirts,Levis Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+36,Shirts,Wrangler,Formal Shirts,Wrangler Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+37,Shirts,Wrangler,Formal Shirts,Wrangler Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+38,Shirts,Wrangler,Formal Shirts,Wrangler Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+39,Shirts,Wrangler,Formal Shirts,Wrangler White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+40,Shirts,Wrangler,Formal Shirts,Wrangler Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+41,Shirts,Raymond,Formal Shirts,Raymond Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+42,Shirts,Raymond,Formal Shirts,Raymond Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+43,Shirts,Raymond,Formal Shirts,Raymond Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+44,Shirts,Raymond,Formal Shirts,Raymond White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+45,Shirts,Raymond,Formal Shirts,Raymond Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+46,Shirts,Mufti,Formal Shirts,Mufti Maroon Shirt,/product-images/shirt-maroon.jpg,DUPLICATE_SHARED,11
+47,Shirts,Mufti,Formal Shirts,Mufti Green Shirt,/product-images/shirt-green.jpg,DUPLICATE_SHARED,11
+48,Shirts,Mufti,Formal Shirts,Mufti Blue Shirt,/product-images/shirt-blue.jpg,DUPLICATE_SHARED,11
+49,Shirts,Mufti,Formal Shirts,Mufti White Shirt,/product-images/shirt-white.jpg,DUPLICATE_SHARED,11
+50,Shirts,Mufti,Formal Shirts,Mufti Black Shirt,/product-images/shirt-black.jpg,DUPLICATE_SHARED,11
+406,"Snacks, chocolates and beverages",Tata Tea,Tea & Coffee,Tata Tea Gold Leaf & Dust Blend 1kg,,MISSING,0
+407,"Snacks, chocolates and beverages",Nescafé,Tea & Coffee,Nescafé Classic Instant Coffee 200g Jar,/product-images/dj-34.webp,UNIQUE_MAPPED,1
+408,"Snacks, chocolates and beverages",Bru,Tea & Coffee,Bru Gold Freeze-Dried Coffee 100g,,MISSING,0
+409,"Snacks, chocolates and beverages",Twinings,Tea & Coffee,Twinings Chamomile & Honey Tea 25 Bags,,MISSING,0
+410,"Snacks, chocolates and beverages",Britannia,Biscuits & Cookies,Britannia Good Day Butter Cookies 600g,,MISSING,0
+411,"Snacks, chocolates and beverages",Sunfeast,Biscuits & Cookies,Sunfeast Dark Fantasy Choco Fills 300g,,MISSING,0
+412,"Snacks, chocolates and beverages",Cadbury,Biscuits & Cookies,Oreo Vanilla Creme Sandwich Biscuits 500g,,MISSING,0
+413,"Snacks, chocolates and beverages",Haldiram's,Chips & Namkeen,Haldiram's Aloo Bhujia Crispy Namkeen 1kg,,MISSING,0
+414,"Snacks, chocolates and beverages",Lay's,Chips & Namkeen,Lay's Magic Masala Potato Chips 143g,,MISSING,0
+415,"Snacks, chocolates and beverages",Bikaji,Chips & Namkeen,Bikaji Bikaneri Bhujia Sev 1kg,,MISSING,0
+416,"Snacks, chocolates and beverages",Lindt,Chocolates,Lindt Excellence 70% Dark Chocolate 100g,,MISSING,0
+417,"Snacks, chocolates and beverages",Cadbury,Chocolates,Cadbury Dairy Milk Silk Roast Almond 143g,,MISSING,0
+418,"Snacks, chocolates and beverages",Ferrero,Chocolates,Ferrero Rocher Hazelnut Chocolates 24 pcs,,MISSING,0
+419,"Snacks, chocolates and beverages",Real,Juices & Drinks,Real Fruit Power Mixed Fruit Juice 1L,/product-images/dj-29.webp,UNIQUE_MAPPED,1
+420,"Snacks, chocolates and beverages",Paper Boat,Juices & Drinks,Paper Boat Aamras Mango Drink 1L,,MISSING,0
+421,"Snacks, chocolates and beverages",Tropicana,Juices & Drinks,Tropicana 100% Orange Juice 1L,,MISSING,0
+422,"Snacks, chocolates and beverages",Cadbury,Health Drinks,Bournvita Chocolate Health Drink 1kg,,MISSING,0
+423,"Snacks, chocolates and beverages",Happilo,Healthy Snacks,Happilo Premium California Almonds 500g,,MISSING,0
+688,"Snacks, chocolates and beverages",Parle,Biscuits & Cookies,Parle-G Gold Glucose Biscuits 1kg Pack,,MISSING,0
+689,"Snacks, chocolates and beverages",Parle,Biscuits & Cookies,Parle Hide & Seek Chocolate Chip Cookies 400g,,MISSING,0
+690,"Snacks, chocolates and beverages",Maggi,Noodles,Maggi 2-Minute Masala Instant Noodles 12 Pack,,MISSING,0
+691,"Snacks, chocolates and beverages",Maggi,Noodles,Maggi Special Masala Instant Noodles 4 Pack,,MISSING,0
+692,"Snacks, chocolates and beverages",Cadbury,Chocolates,Cadbury Celebrations Assorted Chocolate Gift Box,,MISSING,0
+693,"Snacks, chocolates and beverages",Britannia,Biscuits & Cookies,Britannia Marie Gold Tea Biscuits 950g,,MISSING,0
+570,Sports and fitness,Boldfit,Yoga & Mats,Boldfit TPE Non-Slip Yoga Mat 6mm,,MISSING,0
+571,Sports and fitness,Kore,Dumbbells & Weights,Kore PVC Hex Dumbbell Set 10kg (2x5kg),,MISSING,0
+572,Sports and fitness,Kore,Dumbbells & Weights,Kore Adjustable Steel Dumbbell Set 20kg,,MISSING,0
+573,Sports and fitness,Yonex,Badminton,Yonex Nanoray Light 18i Badminton Racquet,,MISSING,0
+574,Sports and fitness,Yonex,Badminton,Yonex Mavis 350 Nylon Shuttlecock Tube,/product-images/dj-146.webp,UNIQUE_MAPPED,1
+575,Sports and fitness,Nivia,Football,Nivia Storm Rubber Football Size 5,/product-images/dj-147.webp,UNIQUE_MAPPED,1
+576,Sports and fitness,SG,Cricket,SG RSD Spark Kashmir Willow Cricket Bat,/product-images/dj-143.webp,UNIQUE_MAPPED,1
+577,Sports and fitness,Strauss,Cardio Gear,Strauss Adjustable Skipping Jump Rope,,MISSING,0
+578,Sports and fitness,Domyos,Strength Bands,Domyos Resistance Loop Bands Set of 5,,MISSING,0
+579,Sports and fitness,Vector X,Cycling,Vector X Matte Black Cycling Helmet,,MISSING,0
+580,Sports and fitness,Cosco,Tennis,Cosco Championship Tennis Balls (3 Pack),/product-images/dj-151.webp,UNIQUE_MAPPED,1
+581,Sports and fitness,ON,Nutrition,Optimum Nutrition Gold Standard Whey 1kg,/product-images/dj-36.webp,UNIQUE_MAPPED,1
+582,Sports and fitness,Boldfit,Hydration,Boldfit Gym Shaker Bottle 700ml,,MISSING,0
+583,Sports and fitness,Nivia,Protective Gear,Nivia Adjustable Wrist Support Pair,,MISSING,0
+584,Sports and fitness,Spalding,Basketball,Spalding TF-150 Outdoor Basketball Size 7,/product-images/dj-140.webp,UNIQUE_MAPPED,1
+585,Sports and fitness,Domyos,Strength Training,Decathlon Fold-Flat Push-Up Bars Pair,,MISSING,0
+602,Watches and accessories,Longines,Wrist Watches,Longines Master Steel Chronograph Watch,/product-images/demo-94.webp,DUPLICATE_SHARED,2
+603,Watches and accessories,Rolex Style,Wrist Watches,Classic Two-Tone Steel Datejust Watch,/product-images/demo-97.webp,DUPLICATE_SHARED,2
+604,Watches and accessories,Submariner Style,Wrist Watches,Classic Dive-Style Metal Sport Watch,/product-images/demo-98.webp,DUPLICATE_SHARED,2
+605,Watches and accessories,Cellini Style,Wrist Watches,Moonphase Brown Leather Dress Watch,/product-images/demo-96.webp,DUPLICATE_SHARED,2
+606,Watches and accessories,Fossil Style,Wrist Watches,Classic Brown Leather Strap Wrist Watch,/product-images/demo-93.webp,DUPLICATE_SHARED,2
+607,Watches and accessories,Ray-Ban Style,Sunglasses,Tortoiseshell Wayfarer Sunglasses,/product-images/demo-154.webp,DUPLICATE_SHARED,2
+608,Watches and accessories,Ray-Ban Style,Sunglasses,Classic Metal Aviator Sunglasses,/product-images/demo-155.webp,DUPLICATE_SHARED,3
+609,Watches and accessories,Oakley Style,Sunglasses,Green Lens Sport Frame Sunglasses,/product-images/demo-156.webp,DUPLICATE_SHARED,2
+610,Watches and accessories,Urban Vogue,Sunglasses,Clear Geometric Frame Sunglasses,/product-images/demo-158.webp,DUPLICATE_SHARED,2
+611,Watches and accessories,Urban Forest,Wallets,Urban Forest Brown Leather Bifold Wallet,/product-images/acc-wallet.jpg,DUPLICATE_SHARED,6
+612,Watches and accessories,Puma Style,Caps,Navy Cotton Twill Baseball Cap,/product-images/acc-cap.jpg,DUPLICATE_SHARED,6
+613,Watches and accessories,Fossil Style,Bracelets,Braided Black Leather Steel Bracelet,/product-images/acc-bracelet.jpg,DUPLICATE_SHARED,6
+614,Watches and accessories,Urban Forest,Keychains,Black Leather & Steel Keychain Fob,/product-images/acc-keychain.jpg,DUPLICATE_SHARED,6
+615,Watches and accessories,Urban Jungle,Travel Bags,Charcoal Canvas Leather Duffel Bag,/product-images/acc-travel-bag.jpg,DUPLICATE_SHARED,6
+616,Watches and accessories,Skybags Style,Backpacks,White Faux-Leather Minimalist Backpack,/product-images/demo-175.webp,DUPLICATE_SHARED,6
+617,Watches and accessories,Woodland,Belts,Woodland Full-Grain Reversible Belt,,MISSING,0

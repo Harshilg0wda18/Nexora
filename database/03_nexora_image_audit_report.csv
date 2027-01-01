@@ -1,0 +1,535 @@
+﻿source_catalog,product_id,name,category,subcategory,brand,price_inr,image_status,local_image_path,image_share_count,notes
+EXISTING,1,Peter England Maroon Shirt,Shirts,Formal Shirts,Peter England,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,2,Peter England Green Shirt,Shirts,Formal Shirts,Peter England,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,3,Peter England Blue Shirt,Shirts,Formal Shirts,Peter England,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,4,Peter England White Shirt,Shirts,Formal Shirts,Peter England,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,5,Peter England Black Shirt,Shirts,Formal Shirts,Peter England,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,6,Allen Solly Maroon Shirt,Shirts,Formal Shirts,Allen Solly,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,7,Allen Solly Green Shirt,Shirts,Formal Shirts,Allen Solly,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,8,Allen Solly Blue Shirt,Shirts,Formal Shirts,Allen Solly,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,9,Allen Solly White Shirt,Shirts,Formal Shirts,Allen Solly,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,10,Allen Solly Black Shirt,Shirts,Formal Shirts,Allen Solly,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,11,Van Heusen Maroon Shirt,Shirts,Formal Shirts,Van Heusen,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,12,Van Heusen Green Shirt,Shirts,Formal Shirts,Van Heusen,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,13,Van Heusen Blue Shirt,Shirts,Formal Shirts,Van Heusen,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,14,Van Heusen White Shirt,Shirts,Formal Shirts,Van Heusen,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,15,Van Heusen Black Shirt,Shirts,Formal Shirts,Van Heusen,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,16,Louis Philippe Maroon Shirt,Shirts,Formal Shirts,Louis Philippe,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,17,Louis Philippe Green Shirt,Shirts,Formal Shirts,Louis Philippe,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,18,Louis Philippe Blue Shirt,Shirts,Formal Shirts,Louis Philippe,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,19,Louis Philippe White Shirt,Shirts,Formal Shirts,Louis Philippe,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,20,Louis Philippe Black Shirt,Shirts,Formal Shirts,Louis Philippe,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,21,Roadster Maroon Shirt,Shirts,Formal Shirts,Roadster,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,22,Roadster Green Shirt,Shirts,Formal Shirts,Roadster,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,23,Roadster Blue Shirt,Shirts,Formal Shirts,Roadster,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,24,Roadster White Shirt,Shirts,Formal Shirts,Roadster,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,25,Roadster Black Shirt,Shirts,Formal Shirts,Roadster,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,26,US Polo Maroon Shirt,Shirts,Formal Shirts,US Polo,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,27,US Polo Green Shirt,Shirts,Formal Shirts,US Polo,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,28,US Polo Blue Shirt,Shirts,Formal Shirts,US Polo,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,29,US Polo White Shirt,Shirts,Formal Shirts,US Polo,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,30,US Polo Black Shirt,Shirts,Formal Shirts,US Polo,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,31,Levis Maroon Shirt,Shirts,Formal Shirts,Levis,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,32,Levis Green Shirt,Shirts,Formal Shirts,Levis,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,33,Levis Blue Shirt,Shirts,Formal Shirts,Levis,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,34,Levis White Shirt,Shirts,Formal Shirts,Levis,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,35,Levis Black Shirt,Shirts,Formal Shirts,Levis,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,36,Wrangler Maroon Shirt,Shirts,Formal Shirts,Wrangler,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,37,Wrangler Green Shirt,Shirts,Formal Shirts,Wrangler,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,38,Wrangler Blue Shirt,Shirts,Formal Shirts,Wrangler,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,39,Wrangler White Shirt,Shirts,Formal Shirts,Wrangler,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,40,Wrangler Black Shirt,Shirts,Formal Shirts,Wrangler,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,41,Raymond Maroon Shirt,Shirts,Formal Shirts,Raymond,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,42,Raymond Green Shirt,Shirts,Formal Shirts,Raymond,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,43,Raymond Blue Shirt,Shirts,Formal Shirts,Raymond,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,44,Raymond White Shirt,Shirts,Formal Shirts,Raymond,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,45,Raymond Black Shirt,Shirts,Formal Shirts,Raymond,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,46,Mufti Maroon Shirt,Shirts,Formal Shirts,Mufti,,MATCHED,/product-images/shirt-maroon.jpg,11,Clean white-bg maroon formal shirt
+EXISTING,47,Mufti Green Shirt,Shirts,Formal Shirts,Mufti,,MATCHED,/product-images/shirt-green.jpg,11,Clean white-bg emerald green formal shirt
+EXISTING,48,Mufti Blue Shirt,Shirts,Formal Shirts,Mufti,,MATCHED,/product-images/shirt-blue.jpg,11,Clean white-bg royal blue formal shirt
+EXISTING,49,Mufti White Shirt,Shirts,Formal Shirts,Mufti,,MATCHED,/product-images/shirt-white.jpg,11,Clean white-bg white formal shirt
+EXISTING,50,Mufti Black Shirt,Shirts,Formal Shirts,Mufti,,MATCHED,/product-images/shirt-black.jpg,11,Clean white-bg black formal shirt
+EXISTING,64,Levis Relaxed Fit Pants,Pants,Relaxed Fit Pants,Levis,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,65,Levis Formal Trousers,Pants,Formal Trousers,Levis,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,66,Levis Cotton Chinos,Pants,Cotton Chinos,Levis,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,67,Levis Cargo Pants,Pants,Cargo Pants,Levis,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,68,Levis Slim Fit Jeans,Pants,Slim Fit Jeans,Levis,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,69,Wrangler Relaxed Fit Pants,Pants,Relaxed Fit Pants,Wrangler,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,70,Wrangler Formal Trousers,Pants,Formal Trousers,Wrangler,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,71,Wrangler Cotton Chinos,Pants,Cotton Chinos,Wrangler,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,72,Wrangler Cargo Pants,Pants,Cargo Pants,Wrangler,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,73,Wrangler Slim Fit Jeans,Pants,Slim Fit Jeans,Wrangler,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,74,Lee Relaxed Fit Pants,Pants,Relaxed Fit Pants,Lee,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,75,Lee Formal Trousers,Pants,Formal Trousers,Lee,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,76,Lee Cotton Chinos,Pants,Cotton Chinos,Lee,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,77,Lee Cargo Pants,Pants,Cargo Pants,Lee,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,78,Lee Slim Fit Jeans,Pants,Slim Fit Jeans,Lee,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,79,Roadster Relaxed Fit Pants,Pants,Relaxed Fit Pants,Roadster,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,80,Roadster Formal Trousers,Pants,Formal Trousers,Roadster,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,81,Roadster Cotton Chinos,Pants,Cotton Chinos,Roadster,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,82,Roadster Cargo Pants,Pants,Cargo Pants,Roadster,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,83,Roadster Slim Fit Jeans,Pants,Slim Fit Jeans,Roadster,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,84,Pepe Jeans Relaxed Fit Pants,Pants,Relaxed Fit Pants,Pepe Jeans,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,85,Pepe Jeans Formal Trousers,Pants,Formal Trousers,Pepe Jeans,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,86,Pepe Jeans Cotton Chinos,Pants,Cotton Chinos,Pepe Jeans,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,87,Pepe Jeans Cargo Pants,Pants,Cargo Pants,Pepe Jeans,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,88,Pepe Jeans Slim Fit Jeans,Pants,Slim Fit Jeans,Pepe Jeans,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,89,Flying Machine Relaxed Fit Pants,Pants,Relaxed Fit Pants,Flying Machine,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,90,Flying Machine Formal Trousers,Pants,Formal Trousers,Flying Machine,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,91,Flying Machine Cotton Chinos,Pants,Cotton Chinos,Flying Machine,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,92,Flying Machine Cargo Pants,Pants,Cargo Pants,Flying Machine,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,93,Flying Machine Slim Fit Jeans,Pants,Slim Fit Jeans,Flying Machine,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,94,Allen Solly Relaxed Fit Pants,Pants,Relaxed Fit Pants,Allen Solly,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,95,Allen Solly Formal Trousers,Pants,Formal Trousers,Allen Solly,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,96,Allen Solly Cotton Chinos,Pants,Cotton Chinos,Allen Solly,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,97,Allen Solly Cargo Pants,Pants,Cargo Pants,Allen Solly,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,98,Allen Solly Slim Fit Jeans,Pants,Slim Fit Jeans,Allen Solly,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,99,Peter England Relaxed Fit Pants,Pants,Relaxed Fit Pants,Peter England,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,100,Peter England Formal Trousers,Pants,Formal Trousers,Peter England,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,101,Peter England Cotton Chinos,Pants,Cotton Chinos,Peter England,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,102,Peter England Cargo Pants,Pants,Cargo Pants,Peter England,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,103,Peter England Slim Fit Jeans,Pants,Slim Fit Jeans,Peter England,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,104,Mufti Relaxed Fit Pants,Pants,Relaxed Fit Pants,Mufti,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,105,Mufti Formal Trousers,Pants,Formal Trousers,Mufti,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,106,Mufti Cotton Chinos,Pants,Cotton Chinos,Mufti,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,107,Mufti Cargo Pants,Pants,Cargo Pants,Mufti,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,108,Mufti Slim Fit Jeans,Pants,Slim Fit Jeans,Mufti,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,109,US Polo Relaxed Fit Pants,Pants,Relaxed Fit Pants,US Polo,,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Clean white-bg khaki relaxed-fit pants
+EXISTING,110,US Polo Formal Trousers,Pants,Formal Trousers,US Polo,,MATCHED,/product-images/pants-formal-trousers.jpg,11,Clean white-bg charcoal formal trousers
+EXISTING,111,US Polo Cotton Chinos,Pants,Cotton Chinos,US Polo,,PRESERVED,/product-images/product-66.jpg,11,Preserved existing clean chino stack photo
+EXISTING,112,US Polo Cargo Pants,Pants,Cargo Pants,US Polo,,PRESERVED,/product-images/product-67.jpg,11,Preserved existing white-bg navy cargo pants photo
+EXISTING,113,US Polo Slim Fit Jeans,Pants,Slim Fit Jeans,US Polo,,UNMATCHED,,0,Image generation quota exhausted; removed unrelated/avatar image
+EXISTING,127,Wallet - Modern,Accessories,Wallet,,,MATCHED,/product-images/acc-wallet.jpg,6,Clean white-bg leather bifold wallet
+EXISTING,128,Wallet - Luxury,Accessories,Wallet,,,MATCHED,/product-images/acc-wallet.jpg,6,Clean white-bg leather bifold wallet
+EXISTING,129,Wallet - Sport,Accessories,Wallet,,,MATCHED,/product-images/acc-wallet.jpg,6,Clean white-bg leather bifold wallet
+EXISTING,130,Wallet - Premium,Accessories,Wallet,,,MATCHED,/product-images/acc-wallet.jpg,6,Clean white-bg leather bifold wallet
+EXISTING,131,Wallet - Classic,Accessories,Wallet,,,MATCHED,/product-images/acc-wallet.jpg,6,Clean white-bg leather bifold wallet
+EXISTING,132,Sunglasses - Modern,Accessories,Sunglasses,,,MATCHED,/product-images/demo-154.webp,1,Tortoiseshell wayfarer sunglasses on white bg
+EXISTING,133,Sunglasses - Luxury,Accessories,Sunglasses,,,MATCHED,/product-images/demo-155.webp,3,Classic aviator sunglasses on white bg
+EXISTING,134,Sunglasses - Sport,Accessories,Sunglasses,,,MATCHED,/product-images/demo-156.webp,1,Green tinted sport sunglasses on white bg
+EXISTING,135,Sunglasses - Premium,Accessories,Sunglasses,,,MATCHED,/product-images/demo-155.webp,3,Classic aviator sunglasses (excluded pixel party glasses)
+EXISTING,136,Sunglasses - Classic,Accessories,Sunglasses,,,PRESERVED,/product-images/demo-158.webp,1,Preserved sunglasses photo on white bg
+EXISTING,137,Wrist Watch - Modern,Accessories,Wrist Watch,,,MATCHED,/product-images/demo-94.webp,2,Longines Master Collection steel watch on white bg
+EXISTING,138,Wrist Watch - Luxury,Accessories,Wrist Watch,,,MATCHED,/product-images/demo-97.webp,1,Two-tone classic datejust watch on white bg
+EXISTING,139,Wrist Watch - Sport,Accessories,Wrist Watch,,,MATCHED,/product-images/demo-98.webp,1,Dive-style sport watch on white bg
+EXISTING,140,Wrist Watch - Premium,Accessories,Wrist Watch,,,MATCHED,/product-images/demo-96.webp,1,Moonphase leather strap watch on white bg
+EXISTING,141,Wrist Watch - Classic,Accessories,Wrist Watch,,,PRESERVED,/product-images/demo-93.webp,1,Preserved brown leather strap watch on white bg
+EXISTING,142,Backpack - Modern,Accessories,Backpack,,,PRESERVED,/product-images/demo-175.webp,6,Preserved white faux-leather backpack
+EXISTING,143,Backpack - Luxury,Accessories,Backpack,,,PRESERVED,/product-images/demo-175.webp,6,Preserved white faux-leather backpack
+EXISTING,144,Backpack - Sport,Accessories,Backpack,,,PRESERVED,/product-images/demo-175.webp,6,Preserved white faux-leather backpack
+EXISTING,145,Backpack - Premium,Accessories,Backpack,,,PRESERVED,/product-images/demo-175.webp,6,Preserved white faux-leather backpack
+EXISTING,146,Backpack - Classic,Accessories,Backpack,,,PRESERVED,/product-images/demo-175.webp,6,Preserved white faux-leather backpack
+EXISTING,147,Belt - Modern,Accessories,Belt,,,UNMATCHED,,0,Image generation quota exhausted; removed wrong image if any
+EXISTING,148,Belt - Luxury,Accessories,Belt,,,UNMATCHED,,0,Image generation quota exhausted; removed wrong image if any
+EXISTING,149,Belt - Sport,Accessories,Belt,,,UNMATCHED,,0,Image generation quota exhausted; removed wrong image if any
+EXISTING,150,Belt - Premium,Accessories,Belt,,,UNMATCHED,,0,Image generation quota exhausted; removed wrong image if any
+EXISTING,151,Belt - Classic,Accessories,Belt,,,UNMATCHED,,0,Image generation quota exhausted; removed wrong image if any
+EXISTING,152,Cap - Modern,Accessories,Cap,,,MATCHED,/product-images/acc-cap.jpg,5,Replaced wrongly assigned cooking pot
+EXISTING,153,Cap - Luxury,Accessories,Cap,,,MATCHED,/product-images/acc-cap.jpg,5,Replaced wrongly assigned cooking pot
+EXISTING,154,Cap - Sport,Accessories,Cap,,,MATCHED,/product-images/acc-cap.jpg,5,Replaced wrongly assigned cooking pot
+EXISTING,155,Cap - Premium,Accessories,Cap,,,MATCHED,/product-images/acc-cap.jpg,5,Replaced wrongly assigned cooking pot
+EXISTING,156,Cap - Classic,Accessories,Cap,,,MATCHED,/product-images/acc-cap.jpg,5,Replaced wrongly assigned cooking pot
+EXISTING,157,Bracelet - Modern,Accessories,Bracelet,,,MATCHED,/product-images/acc-bracelet.jpg,5,Clean white-bg braided leather & steel bracelet
+EXISTING,158,Bracelet - Luxury,Accessories,Bracelet,,,MATCHED,/product-images/acc-bracelet.jpg,5,Clean white-bg braided leather & steel bracelet
+EXISTING,159,Bracelet - Sport,Accessories,Bracelet,,,MATCHED,/product-images/acc-bracelet.jpg,5,Clean white-bg braided leather & steel bracelet
+EXISTING,160,Bracelet - Premium,Accessories,Bracelet,,,MATCHED,/product-images/acc-bracelet.jpg,5,Clean white-bg braided leather & steel bracelet
+EXISTING,161,Bracelet - Classic,Accessories,Bracelet,,,MATCHED,/product-images/acc-bracelet.jpg,5,Clean white-bg braided leather & steel bracelet
+EXISTING,162,Perfume - Modern,Accessories,Perfume,,,MATCHED,/product-images/demo-6.webp,2,Minimalist perfume bottle (CK One) on white bg
+EXISTING,163,Perfume - Luxury,Accessories,Perfume,,,MATCHED,/product-images/demo-7.webp,2,Black luxury perfume bottle (Chanel Coco Noir)
+EXISTING,164,Perfume - Sport,Accessories,Perfume,,,MATCHED,/product-images/demo-9.webp,2,Fresh perfume bottle (Dolce Shine) on white bg
+EXISTING,165,Perfume - Premium,Accessories,Perfume,,,MATCHED,/product-images/demo-8.webp,2,Gold perfume bottle (Dior J'adore) on white bg
+EXISTING,166,Perfume - Classic,Accessories,Perfume,,,MATCHED,/product-images/demo-10.webp,2,Classic perfume bottle (Gucci Bloom) on white bg
+EXISTING,167,Travel Bag - Modern,Accessories,Travel Bag,,,MATCHED,/product-images/acc-travel-bag.jpg,6,Clean white-bg charcoal & leather duffel travel bag
+EXISTING,168,Travel Bag - Luxury,Accessories,Travel Bag,,,MATCHED,/product-images/acc-travel-bag.jpg,6,Clean white-bg charcoal & leather duffel travel bag
+EXISTING,169,Travel Bag - Sport,Accessories,Travel Bag,,,MATCHED,/product-images/acc-travel-bag.jpg,6,Clean white-bg charcoal & leather duffel travel bag
+EXISTING,170,Travel Bag - Premium,Accessories,Travel Bag,,,MATCHED,/product-images/acc-travel-bag.jpg,6,Clean white-bg charcoal & leather duffel travel bag
+EXISTING,171,Travel Bag - Classic,Accessories,Travel Bag,,,MATCHED,/product-images/acc-travel-bag.jpg,6,Clean white-bg charcoal & leather duffel travel bag
+EXISTING,172,Keychain - Modern,Accessories,Keychain,,,MATCHED,/product-images/acc-keychain.jpg,5,Clean white-bg black leather & steel keychain
+EXISTING,173,Keychain - Luxury,Accessories,Keychain,,,MATCHED,/product-images/acc-keychain.jpg,5,Clean white-bg black leather & steel keychain
+EXISTING,174,Keychain - Sport,Accessories,Keychain,,,MATCHED,/product-images/acc-keychain.jpg,5,Clean white-bg black leather & steel keychain
+EXISTING,175,Keychain - Premium,Accessories,Keychain,,,MATCHED,/product-images/acc-keychain.jpg,5,Clean white-bg black leather & steel keychain
+EXISTING,176,Keychain - Classic,Accessories,Keychain,,,MATCHED,/product-images/acc-keychain.jpg,5,Clean white-bg black leather & steel keychain
+EXISTING,190,iPhone 16 Pro - Green,Mobiles,Smartphones,Apple,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,191,iPhone 16 Pro - Silver,Mobiles,Smartphones,Apple,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,192,iPhone 16 Pro - Blue,Mobiles,Smartphones,Apple,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,193,iPhone 16 Pro - White,Mobiles,Smartphones,Apple,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,194,iPhone 16 Pro - Black,Mobiles,Smartphones,Apple,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,195,Samsung Galaxy S25 - Green,Mobiles,Smartphones,Samsung,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,196,Samsung Galaxy S25 - Silver,Mobiles,Smartphones,Samsung,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,197,Samsung Galaxy S25 - Blue,Mobiles,Smartphones,Samsung,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,198,Samsung Galaxy S25 - White,Mobiles,Smartphones,Samsung,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,199,Samsung Galaxy S25 - Black,Mobiles,Smartphones,Samsung,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,200,OnePlus 13R - Green,Mobiles,Smartphones,OnePlus,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,201,OnePlus 13R - Silver,Mobiles,Smartphones,OnePlus,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,202,OnePlus 13R - Blue,Mobiles,Smartphones,OnePlus,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,203,OnePlus 13R - White,Mobiles,Smartphones,OnePlus,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,204,OnePlus 13R - Black,Mobiles,Smartphones,OnePlus,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,205,Google Pixel 9 Pro - Green,Mobiles,Smartphones,Google,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,206,Google Pixel 9 Pro - Silver,Mobiles,Smartphones,Google,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,207,Google Pixel 9 Pro - Blue,Mobiles,Smartphones,Google,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,208,Google Pixel 9 Pro - White,Mobiles,Smartphones,Google,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,209,Google Pixel 9 Pro - Black,Mobiles,Smartphones,Google,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,210,Redmi Note 14 Pro - Green,Mobiles,Smartphones,Redmi,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,211,Redmi Note 14 Pro - Silver,Mobiles,Smartphones,Redmi,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,212,Redmi Note 14 Pro - Blue,Mobiles,Smartphones,Redmi,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,213,Redmi Note 14 Pro - White,Mobiles,Smartphones,Redmi,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,214,Redmi Note 14 Pro - Black,Mobiles,Smartphones,Redmi,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,215,Vivo V50 Pro - Green,Mobiles,Smartphones,Vivo,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,216,Vivo V50 Pro - Silver,Mobiles,Smartphones,Vivo,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,217,Vivo V50 Pro - Blue,Mobiles,Smartphones,Vivo,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,218,Vivo V50 Pro - White,Mobiles,Smartphones,Vivo,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,219,Vivo V50 Pro - Black,Mobiles,Smartphones,Vivo,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,220,OPPO Find X8 - Green,Mobiles,Smartphones,OPPO,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,221,OPPO Find X8 - Silver,Mobiles,Smartphones,OPPO,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,222,OPPO Find X8 - Blue,Mobiles,Smartphones,OPPO,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,223,OPPO Find X8 - White,Mobiles,Smartphones,OPPO,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,224,OPPO Find X8 - Black,Mobiles,Smartphones,OPPO,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,225,Realme GT 7 Pro - Green,Mobiles,Smartphones,Realme,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,226,Realme GT 7 Pro - Silver,Mobiles,Smartphones,Realme,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,227,Realme GT 7 Pro - Blue,Mobiles,Smartphones,Realme,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,228,Realme GT 7 Pro - White,Mobiles,Smartphones,Realme,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,229,Realme GT 7 Pro - Black,Mobiles,Smartphones,Realme,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,230,Motorola Edge 50 Pro - Green,Mobiles,Smartphones,Motorola,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,231,Motorola Edge 50 Pro - Silver,Mobiles,Smartphones,Motorola,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,232,Motorola Edge 50 Pro - Blue,Mobiles,Smartphones,Motorola,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,233,Motorola Edge 50 Pro - White,Mobiles,Smartphones,Motorola,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,234,Motorola Edge 50 Pro - Black,Mobiles,Smartphones,Motorola,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,235,Nothing Phone 2a - Green,Mobiles,Smartphones,Nothing,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,236,Nothing Phone 2a - Silver,Mobiles,Smartphones,Nothing,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,237,Nothing Phone 2a - Blue,Mobiles,Smartphones,Nothing,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,238,Nothing Phone 2a - White,Mobiles,Smartphones,Nothing,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,239,Nothing Phone 2a - Black,Mobiles,Smartphones,Nothing,,UNMATCHED,,0,"Removed wrong/outdated phone model image (e.g. iPhone 5s, S7, S1, A57, C35); exact model & color photo required"
+EXISTING,253,Fast Charger - Ultra,Mobile Accessories,Fast Charger,,,MATCHED,/product-images/demo-104.webp,7,Wall charger adapter & cable (replaced wireless pad)
+EXISTING,254,Fast Charger - Premium,Mobile Accessories,Fast Charger,,,MATCHED,/product-images/demo-104.webp,7,Wall charger adapter & cable (replaced wireless pad)
+EXISTING,255,Fast Charger - Pro,Mobile Accessories,Fast Charger,,,MATCHED,/product-images/demo-104.webp,7,Wall charger adapter & cable (replaced wireless pad)
+EXISTING,256,Fast Charger - Standard,Mobile Accessories,Fast Charger,,,MATCHED,/product-images/demo-104.webp,7,Wall charger adapter & cable (replaced wireless pad)
+EXISTING,257,Fast Charger - Basic,Mobile Accessories,Fast Charger,,,MATCHED,/product-images/demo-104.webp,7,Wall charger adapter & cable (replaced wireless pad)
+EXISTING,258,USB Cable - Ultra,Mobile Accessories,USB Cable,,,MATCHED,/product-images/macc-usb-cable.jpg,6,Clean white-bg braided USB-C cable
+EXISTING,259,USB Cable - Premium,Mobile Accessories,USB Cable,,,MATCHED,/product-images/macc-usb-cable.jpg,6,Clean white-bg braided USB-C cable
+EXISTING,260,USB Cable - Pro,Mobile Accessories,USB Cable,,,MATCHED,/product-images/macc-usb-cable.jpg,6,Clean white-bg braided USB-C cable
+EXISTING,261,USB Cable - Standard,Mobile Accessories,USB Cable,,,MATCHED,/product-images/macc-usb-cable.jpg,6,Clean white-bg braided USB-C cable
+EXISTING,262,USB Cable - Basic,Mobile Accessories,USB Cable,,,MATCHED,/product-images/macc-usb-cable.jpg,6,Clean white-bg braided USB-C cable
+EXISTING,263,Power Bank - Ultra,Mobile Accessories,Power Bank,,,MATCHED,/product-images/demo-105.webp,6,Portable MagSafe battery pack power bank
+EXISTING,264,Power Bank - Premium,Mobile Accessories,Power Bank,,,MATCHED,/product-images/demo-105.webp,6,Portable MagSafe battery pack power bank
+EXISTING,265,Power Bank - Pro,Mobile Accessories,Power Bank,,,MATCHED,/product-images/demo-105.webp,6,Portable MagSafe battery pack power bank
+EXISTING,266,Power Bank - Standard,Mobile Accessories,Power Bank,,,MATCHED,/product-images/demo-105.webp,6,Portable MagSafe battery pack power bank
+EXISTING,267,Power Bank - Basic,Mobile Accessories,Power Bank,,,MATCHED,/product-images/demo-105.webp,6,Portable MagSafe battery pack power bank
+EXISTING,268,Wireless Earbuds - Ultra,Mobile Accessories,Wireless Earbuds,,,PRESERVED,/product-images/demo-100.webp,5,Preserved white TWS wireless earbuds
+EXISTING,269,Wireless Earbuds - Premium,Mobile Accessories,Wireless Earbuds,,,PRESERVED,/product-images/demo-100.webp,5,Preserved white TWS wireless earbuds
+EXISTING,270,Wireless Earbuds - Pro,Mobile Accessories,Wireless Earbuds,,,PRESERVED,/product-images/demo-100.webp,5,Preserved white TWS wireless earbuds
+EXISTING,271,Wireless Earbuds - Standard,Mobile Accessories,Wireless Earbuds,,,MATCHED,/product-images/demo-107.webp,3,Wireless earphones neckband (Beats Flex)
+EXISTING,272,Wireless Earbuds - Basic,Mobile Accessories,Wireless Earbuds,,,MATCHED,/product-images/demo-107.webp,3,Wireless earphones neckband (Beats Flex)
+EXISTING,273,Bluetooth Headphones - Ultra,Mobile Accessories,Bluetooth Headphones,,,MATCHED,/product-images/demo-101.webp,6,Over-ear silver wireless headphones
+EXISTING,274,Bluetooth Headphones - Premium,Mobile Accessories,Bluetooth Headphones,,,MATCHED,/product-images/demo-101.webp,6,Over-ear silver wireless headphones
+EXISTING,275,Bluetooth Headphones - Pro,Mobile Accessories,Bluetooth Headphones,,,MATCHED,/product-images/demo-101.webp,6,Over-ear silver wireless headphones
+EXISTING,276,Bluetooth Headphones - Standard,Mobile Accessories,Bluetooth Headphones,,,MATCHED,/product-images/demo-101.webp,6,Over-ear silver wireless headphones
+EXISTING,277,Bluetooth Headphones - Basic,Mobile Accessories,Bluetooth Headphones,,,MATCHED,/product-images/demo-101.webp,6,Over-ear silver wireless headphones
+EXISTING,278,Mobile Case - Ultra,Mobile Accessories,Mobile Case,,,MATCHED,/product-images/demo-108.webp,6,Silicone protective smartphone case
+EXISTING,279,Mobile Case - Premium,Mobile Accessories,Mobile Case,,,MATCHED,/product-images/demo-108.webp,6,Silicone protective smartphone case
+EXISTING,280,Mobile Case - Pro,Mobile Accessories,Mobile Case,,,MATCHED,/product-images/demo-108.webp,6,Silicone protective smartphone case
+EXISTING,281,Mobile Case - Standard,Mobile Accessories,Mobile Case,,,MATCHED,/product-images/demo-108.webp,6,Silicone protective smartphone case
+EXISTING,282,Mobile Case - Basic,Mobile Accessories,Mobile Case,,,MATCHED,/product-images/demo-108.webp,6,Silicone protective smartphone case
+EXISTING,283,Screen Protector - Ultra,Mobile Accessories,Screen Protector,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,284,Screen Protector - Premium,Mobile Accessories,Screen Protector,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,285,Screen Protector - Pro,Mobile Accessories,Screen Protector,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,286,Screen Protector - Standard,Mobile Accessories,Screen Protector,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,287,Screen Protector - Basic,Mobile Accessories,Screen Protector,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,288,Bluetooth Speaker - Ultra,Mobile Accessories,Bluetooth Speaker,,,MATCHED,/product-images/demo-99.webp,5,Cylindrical wireless smart speaker
+EXISTING,289,Bluetooth Speaker - Premium,Mobile Accessories,Bluetooth Speaker,,,MATCHED,/product-images/demo-103.webp,3,Compact spherical wireless speaker
+EXISTING,290,Bluetooth Speaker - Pro,Mobile Accessories,Bluetooth Speaker,,,MATCHED,/product-images/demo-99.webp,5,Cylindrical wireless smart speaker
+EXISTING,291,Bluetooth Speaker - Standard,Mobile Accessories,Bluetooth Speaker,,,MATCHED,/product-images/demo-103.webp,3,Compact spherical wireless speaker
+EXISTING,292,Bluetooth Speaker - Basic,Mobile Accessories,Bluetooth Speaker,,,MATCHED,/product-images/demo-99.webp,5,Cylindrical wireless smart speaker
+EXISTING,293,Mobile Stand - Ultra,Mobile Accessories,Mobile Stand,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,294,Mobile Stand - Premium,Mobile Accessories,Mobile Stand,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,295,Mobile Stand - Pro,Mobile Accessories,Mobile Stand,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,296,Mobile Stand - Standard,Mobile Accessories,Mobile Stand,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,297,Mobile Stand - Basic,Mobile Accessories,Mobile Stand,,,UNMATCHED,,0,Image generation quota exhausted; needs dedicated clean product photo
+EXISTING,298,Wireless Charging Pad - Ultra,Mobile Accessories,Wireless Charging Pad,,,PRESERVED,/product-images/demo-102.webp,6,Preserved white wireless charging pad
+EXISTING,299,Wireless Charging Pad - Premium,Mobile Accessories,Wireless Charging Pad,,,PRESERVED,/product-images/demo-102.webp,6,Preserved white wireless charging pad
+EXISTING,300,Wireless Charging Pad - Pro,Mobile Accessories,Wireless Charging Pad,,,PRESERVED,/product-images/demo-102.webp,6,Preserved white wireless charging pad
+EXISTING,301,Wireless Charging Pad - Standard,Mobile Accessories,Wireless Charging Pad,,,PRESERVED,/product-images/demo-102.webp,6,Preserved white wireless charging pad
+EXISTING,302,Wireless Charging Pad - Basic,Mobile Accessories,Wireless Charging Pad,,,PRESERVED,/product-images/demo-102.webp,6,Preserved white wireless charging pad
+NEW_NEXORA,,Allen Solly Navy Oxford Button-Down Shirt,Fashion and Clothing,Casual Shirts,Allen Solly,1799,MATCHED,/product-images/shirt-blue.jpg,11,Verified local studio photo
+NEW_NEXORA,,Raymond Crisp White Poplin Dress Shirt,Fashion and Clothing,Formal Shirts,Raymond,2199,MATCHED,/product-images/shirt-white.jpg,11,Verified local studio photo
+NEW_NEXORA,,Van Heusen Jet Black Slim Formal Shirt,Fashion and Clothing,Formal Shirts,Van Heusen,1999,MATCHED,/product-images/shirt-black.jpg,11,Verified local studio photo
+NEW_NEXORA,,Louis Philippe Maroon Cotton Formal Shirt,Fashion and Clothing,Formal Shirts,Louis Philippe,2299,MATCHED,/product-images/shirt-maroon.jpg,11,Verified local studio photo
+NEW_NEXORA,,Peter England Emerald Green Formal Shirt,Fashion and Clothing,Formal Shirts,Peter England,1649,MATCHED,/product-images/shirt-green.jpg,11,Verified local studio photo
+NEW_NEXORA,,Levis Charcoal Pleated Formal Trousers,Fashion and Clothing,Formal Trousers,Levis,2499,MATCHED,/product-images/pants-formal-trousers.jpg,11,Verified local studio photo
+NEW_NEXORA,,Wrangler Khaki Relaxed-Fit Cotton Pants,Fashion and Clothing,Relaxed Fit Pants,Wrangler,1899,MATCHED,/product-images/pants-relaxed-fit.jpg,11,Verified local studio photo
+NEW_NEXORA,,US Polo Olive Utility Cargo Trousers,Fashion and Clothing,Cargo Pants,US Polo,2299,MATCHED,/product-images/product-67.jpg,11,Verified local studio photo
+NEW_NEXORA,,Mufti Assorted Stretch Cotton Chinos,Fashion and Clothing,Cotton Chinos,Mufti,1999,MATCHED,/product-images/product-66.jpg,11,Verified local studio photo
+NEW_NEXORA,,Roadster Crew-Neck Cotton T-Shirt Pack,Fashion and Clothing,T-Shirts,Roadster,899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Fabindia Handloom Cotton Straight Kurta,Fashion and Clothing,Ethnic Wear,Fabindia,1890,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Jockey Men's Zip-Up Fleece Hoodie,Fashion and Clothing,Winter Wear,Jockey,1749,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,W for Woman Floral Printed Cotton Kurti,Fashion and Clothing,Ethnic Wear,W,1599,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Marks & Spencer Tailored Navy Blazer,Fashion and Clothing,Formal Wear,Marks & Spencer,5499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Nike Revolution 7 Running Shoes,Footwear,Running Shoes,Nike,3695,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Adidas Ultrabounce Sports Sneakers,Footwear,Running Shoes,Adidas,4299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Puma Smash v2 Leather Casual Sneakers,Footwear,Casual Sneakers,Puma,2799,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Woodland Camel Nubuck Outdoor Boots,Footwear,Outdoor Boots,Woodland,3895,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Bata Men's Black Derby Formal Shoes,Footwear,Formal Shoes,Bata,2199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Clarks Tan Slip-On Leather Loafers,Footwear,Formal Shoes,Clarks,4599,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Crocs Classic Lightweight Clogs,Footwear,Sandals & Floaters,Crocs,2995,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Sparx Men's Athletic Sports Sandals,Footwear,Sandals & Floaters,Sparx,949,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Skechers Go Walk Slip-On Walking Shoes,Footwear,Walking Shoes,Skechers,4199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Red Tape White Minimalist Sneakers,Footwear,Casual Sneakers,Red Tape,1699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Liberty Women's Comfortable Wedge Sandals,Footwear,Women's Footwear,Liberty,1299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Campus Running Knit Lace-Up Shoes,Footwear,Running Shoes,Campus,1399,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Samsung Galaxy Tab S9 FE 10.9-inch Wi-Fi,Mobiles and Tablets,Tablets,Samsung,34999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Apple iPad 10th Gen 10.9-inch 64GB Wi-Fi,Mobiles and Tablets,Tablets,Apple,33900,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Xiaomi Pad 6 11-inch 144Hz Tablet,Mobiles and Tablets,Tablets,Xiaomi,23999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,OnePlus Pad Go 11.35-inch ReadFit Display,Mobiles and Tablets,Tablets,OnePlus,19999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Lenovo Tab M11 with Pen 11-inch FHD,Mobiles and Tablets,Tablets,Lenovo,14999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Nokia 2660 Flip 4G VoLTE Feature Phone,Mobiles and Tablets,Feature Phones,Nokia,4699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Samsung Galaxy A55 5G 128GB,Mobiles and Tablets,Smartphones,Samsung,36999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,OnePlus Nord CE4 Lite 5G 128GB,Mobiles and Tablets,Smartphones,OnePlus,17999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Motorola G85 5G 128GB Curved pOLED,Mobiles and Tablets,Smartphones,Motorola,16999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Redmi 13 5G 128GB Dual Glass,Mobiles and Tablets,Smartphones,Redmi,13999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Realme Narzo 70 Turbo 5G 128GB,Mobiles and Tablets,Smartphones,Realme,15999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Apple iPad Air M2 11-inch 128GB,Mobiles and Tablets,Tablets,Apple,59900,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Anker 65W GaN Dual-Port USB-C Fast Charger,Mobile Accessories,Fast Charger,Anker,2499,MATCHED,/product-images/demo-104.webp,7,Verified local studio photo
+NEW_NEXORA,,Belkin Braided USB-C to USB-C 100W Cable 2m,Mobile Accessories,USB Cable,Belkin,999,MATCHED,/product-images/macc-usb-cable.jpg,6,Verified local studio photo
+NEW_NEXORA,,Mi 20000mAh 33W SonicCharge Power Bank,Mobile Accessories,Power Bank,Xiaomi,2199,MATCHED,/product-images/demo-105.webp,6,Verified local studio photo
+NEW_NEXORA,,Apple MagSafe Wireless Charging Puck,Mobile Accessories,Wireless Charging Pad,Apple,4299,MATCHED,/product-images/demo-102.webp,6,Verified local studio photo
+NEW_NEXORA,,Sony WF-C700N ANC True Wireless Earbuds,Mobile Accessories,Wireless Earbuds,Sony,6990,MATCHED,/product-images/demo-100.webp,5,Verified local studio photo
+NEW_NEXORA,,Beats Flex All-Day Wireless Neckband Earphones,Mobile Accessories,Wireless Earbuds,Beats,4999,MATCHED,/product-images/demo-107.webp,3,Verified local studio photo
+NEW_NEXORA,,JBL Flip 6 Portable Waterproof Bluetooth Speaker,Mobile Accessories,Bluetooth Speaker,JBL,9499,MATCHED,/product-images/demo-99.webp,5,Verified local studio photo
+NEW_NEXORA,,Spigen Mag Armor Matte Protective Phone Case,Mobile Accessories,Mobile Case,Spigen,1499,MATCHED,/product-images/demo-108.webp,6,Verified local studio photo
+NEW_NEXORA,,ESR 3-Pack Tempered Glass Screen Protector,Mobile Accessories,Screen Protector,ESR,699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Portronics Adjustable Aluminum Desk Phone Stand,Mobile Accessories,Mobile Stand,Portronics,499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Boat Airdopes 141 True Wireless Earbuds,Mobile Accessories,Wireless Earbuds,boAt,1299,MATCHED,/product-images/demo-100.webp,5,Verified local studio photo
+NEW_NEXORA,,Samsung 25W Super Fast Travel Adapter,Mobile Accessories,Fast Charger,Samsung,1299,MATCHED,/product-images/demo-104.webp,7,Verified local studio photo
+NEW_NEXORA,,Samsung 43-inch Crystal 4K UHD Smart TV,Electronics,Smart TVs,Samsung,31990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,LG 55-inch 4K WebOS OLED Smart TV,Electronics,Smart TVs,LG,94990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Sony WH-1000XM5 Wireless ANC Headphones,Electronics,Audio Systems,Sony,26990,MATCHED,/product-images/demo-101.webp,6,Verified local studio photo
+NEW_NEXORA,,JBL Cinema SB271 2.1 Channel Soundbar,Electronics,Audio Systems,JBL,11999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Amazon Echo Plus Smart Home Speaker,Electronics,Audio Systems,Amazon,7999,MATCHED,/product-images/demo-99.webp,5,Verified local studio photo
+NEW_NEXORA,,Apple HomePod Mini Compact Smart Speaker,Electronics,Audio Systems,Apple,9900,MATCHED,/product-images/demo-103.webp,3,Verified local studio photo
+NEW_NEXORA,,Canon EOS R50 Mirrorless Camera Kit,Electronics,Cameras,Canon,64990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,GoPro HERO12 Black Action Camera,Electronics,Cameras,GoPro,34990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Amazfit GTR 4 AMOLED Smartwatch,Electronics,Smartwatches,Amazfit,14999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Noise ColorFit Pro 5 Smart Fitness Watch,Electronics,Smartwatches,Noise,3499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,TP-Link Archer AX23 Wi-Fi 6 Dual-Band Router,Electronics,Networking,TP-Link,3299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Epson EcoTank L3250 All-in-One Wi-Fi Printer,Electronics,Printers,Epson,14299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Apple MacBook Air M3 13.6-inch 256GB,Computers and Laptops,Laptops,Apple,104900,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,HP Pavilion 15 Core i5 13th Gen 16GB/512GB,Computers and Laptops,Laptops,HP,59990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Dell Inspiron 14 Ryzen 5 16GB/512GB SSD,Computers and Laptops,Laptops,Dell,52990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Lenovo IdeaPad Gaming 3 RTX 3050 16GB,Computers and Laptops,Laptops,Lenovo,64990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,ASUS Vivobook 16 OLED Core i7 16GB/1TB,Computers and Laptops,Laptops,ASUS,74990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,LG UltraGear 27-inch QHD 165Hz Gaming Monitor,Computers and Laptops,Monitors,LG,21999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Dell P2422H 24-inch FHD IPS Office Monitor,Computers and Laptops,Monitors,Dell,13499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Logitech MX Master 3S Wireless Mouse,Computers and Laptops,Keyboards & Mice,Logitech,8995,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Keychron K2 V2 Mechanical Wireless Keyboard,Computers and Laptops,Keyboards & Mice,Keychron,7499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Samsung T7 Shield 1TB Portable NVMe SSD,Computers and Laptops,Storage Drives,Samsung,8999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,WD Elements 2TB USB 3.0 External HDD,Computers and Laptops,Storage Drives,Western Digital,5899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Anker 7-in-1 USB-C Multiport Hub Adapter,Computers and Laptops,Laptop Accessories,Anker,3199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Tata Sampann Unpolished Chana Dal 1kg,Grocery and Staples,Dry Pulses,Tata Sampann,145,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Tata Salt Vacuum Evaporated Iodized 1kg,Grocery and Staples,Sugar & Salt,Tata,28,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Everest Kashmiri Lal Chilli Powder 200g,Grocery and Staples,Spices & Masala,Everest,148,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,MDH Garam Masala Whole Spice Blend 100g,Grocery and Staples,Spices & Masala,MDH,96,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Catch Sprinklers Black Pepper Powder 100g,Grocery and Staples,Spices & Masala,Catch,132,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Happilo Premium California Almonds 500g,Grocery and Staples,Dry Fruits,Happilo,489,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Vedaka Whole Cashew Nuts W320 500g,Grocery and Staples,Dry Fruits,Vedaka,515,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Dabur Pure Forest Honey 1kg Glass Jar,Grocery and Staples,Condiments,Dabur,425,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Kissan Fresh Tomato Ketchup 950g Bottle,Grocery and Staples,Condiments,Kissan,142,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Madhur Pure Hygienic Refined Sugar 5kg,Grocery and Staples,Sugar & Salt,Madhur,248,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Saffola Classic Masala Oats 500g,Grocery and Staples,Breakfast Staples,Saffola,199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Quaker Rolled Wholegrain Oats 1.5kg,Grocery and Staples,Breakfast Staples,Quaker,285,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,India Gate Feast Rozzana Basmati Rice 5kg,"Rice, Flour, Pulses and Cooking Oil",Basmati Rice,India Gate,495,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Daawat Traditional Basmati Rice 5kg,"Rice, Flour, Pulses and Cooking Oil",Basmati Rice,Daawat,699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Sona Masoori Raw Ponni Rice 10kg Bag,"Rice, Flour, Pulses and Cooking Oil",Everyday Rice,24 Mantra,760,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Aashirvaad Shudh Chakki Whole Wheat Atta 10kg,"Rice, Flour, Pulses and Cooking Oil",Atta & Flour,Aashirvaad,465,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Pillsbury Multigrain Healthy Atta 5kg,"Rice, Flour, Pulses and Cooking Oil",Atta & Flour,Pillsbury,315,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Fortune Besan Chana Flour 1kg,"Rice, Flour, Pulses and Cooking Oil",Atta & Flour,Fortune,118,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,24 Mantra Organic Toor Dal 1kg,"Rice, Flour, Pulses and Cooking Oil",Dal & Pulses,24 Mantra,235,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Organic Tattva Yellow Moong Dal 1kg,"Rice, Flour, Pulses and Cooking Oil",Dal & Pulses,Organic Tattva,198,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Fortune Sunlite Refined Sunflower Oil 5L,"Rice, Flour, Pulses and Cooking Oil",Cooking Oil,Fortune,749,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Saffola Gold Blended Edible Oil 5L,"Rice, Flour, Pulses and Cooking Oil",Cooking Oil,Saffola,879,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Borges Extra Virgin Olive Oil 1L Tin,"Rice, Flour, Pulses and Cooking Oil",Cooking Oil,Borges,1399,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Amul Pure Cow Ghee 1L Tin,"Rice, Flour, Pulses and Cooking Oil",Ghee & Fats,Amul,645,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Tata Tea Gold Leaf & Dust Blend 1kg,Snacks and Beverages,Tea & Coffee,Tata Tea,565,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Nescafé Classic Instant Coffee 200g Jar,Snacks and Beverages,Tea & Coffee,Nescafé,645,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Bru Gold Freeze-Dried Coffee 100g,Snacks and Beverages,Tea & Coffee,Bru,385,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Britannia Good Day Butter Cookies 600g,Snacks and Beverages,Biscuits & Cookies,Britannia,120,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Sunfeast Dark Fantasy Choco Fills 300g,Snacks and Beverages,Biscuits & Cookies,Sunfeast,145,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Haldiram's Aloo Bhujia Crispy Namkeen 1kg,Snacks and Beverages,Chips & Namkeen,Haldiram's,240,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Lay's India's Magic Masala Potato Chips 143g,Snacks and Beverages,Chips & Namkeen,Lay's,50,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Real Fruit Power Mixed Fruit Juice 1L,Snacks and Beverages,Juices & Drinks,Real,125,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Paper Boat Aamras Mango Drink 1L,Snacks and Beverages,Juices & Drinks,Paper Boat,115,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Bournvita Chocolate Health Drink 1kg Refill,Snacks and Beverages,Health Drinks,Cadbury,415,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Lindt Excellence 70% Dark Chocolate Bar 100g,Snacks and Beverages,Chocolates,Lindt,495,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Twinings Chamomile & Honey Herbal Tea 25 Bags,Snacks and Beverages,Tea & Coffee,Twinings,340,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Colgate Total Advanced Health Toothpaste 300g,Daily Essentials,Oral Care,Colgate,245,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Oral-B CrossAction Soft Toothbrush Pack of 4,Daily Essentials,Oral Care,Oral-B,199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Listerine Cool Mint Mouthwash 500ml,Daily Essentials,Oral Care,Listerine,265,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Dettol Original Germ Protection Bath Soap 4x125g,Daily Essentials,Bath & Soaps,Dettol,215,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Dove Cream Beauty Bathing Bar Pack of 4,Daily Essentials,Bath & Soaps,Dove,275,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Origami So Soft Kitchen Paper Towels 4 Rolls,Daily Essentials,Paper Products,Origami,229,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Kleenex Facial Tissues Soft Box Pack of 3,Daily Essentials,Paper Products,Kleenex,289,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Duracell Ultra AA Alkaline Batteries Pack of 8,Daily Essentials,Batteries,Duracell,299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Philips 9W B22 Cool Daylight LED Bulb Pack of 4,Daily Essentials,Lighting,Philips,349,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Freshwrapp Aluminium Food Foil Roll 72m,Daily Essentials,Kitchen Wrap,Hindalco,329,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Glad Cling Wrap Food Storage Roll 30m,Daily Essentials,Kitchen Wrap,Glad,185,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Handy Plastic Trash Bags Medium 90 Count,Daily Essentials,Waste Bags,Presto,249,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Surf Excel Matic Liquid Front Load 2L,Detergents and Cleaning Supplies,Laundry Detergent,Surf Excel,465,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Ariel Complete Detergent Powder 4kg,Detergents and Cleaning Supplies,Laundry Detergent,Ariel,699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Comfort After Wash Fabric Conditioner 2L,Detergents and Cleaning Supplies,Fabric Care,Comfort,419,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Vim Dishwash Gel Lemon Refill Pouch 2L,Detergents and Cleaning Supplies,Dishwash,Vim,395,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Finish All-in-One Dishwasher Tablets 60 Pack,Detergents and Cleaning Supplies,Dishwash,Finish,1199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Lizol Citrus Disinfectant Floor Cleaner 2L,Detergents and Cleaning Supplies,Floor Cleaners,Lizol,395,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Harpic Power Plus Toilet Cleaner 1L Pack of 2,Detergents and Cleaning Supplies,Bathroom Cleaners,Harpic,365,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Colin Glass & Surface Cleaner Spray 1L,Detergents and Cleaning Supplies,Surface Sprays,Colin,195,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Scotch-Brite Heavy Duty Scrub Pad Pack of 6,Detergents and Cleaning Supplies,Cleaning Tools,Scotch-Brite,139,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Gala Microfiber Spin Mop Bucket Set,Detergents and Cleaning Supplies,Cleaning Tools,Gala,1299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Odonil Room Freshener Spray Lavender 220ml,Detergents and Cleaning Supplies,Air Fresheners,Odonil,159,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Vanish Oxi Action Stain Remover Liquid 800ml,Detergents and Cleaning Supplies,Fabric Care,Vanish,249,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,CeraVe Foaming Facial Cleanser 236ml,Beauty and Personal Care,Skincare,CeraVe,1199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Minimalist Niacinamide 10% Face Serum 30ml,Beauty and Personal Care,Skincare,Minimalist,599,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Neutrogena Hydro Boost Water Gel 50g,Beauty and Personal Care,Skincare,Neutrogena,1099,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,La Roche-Posay Anthelios SPF 50+ Sunscreen 50ml,Beauty and Personal Care,Skincare,La Roche-Posay,1850,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,L'Oréal Paris Total Repair 5 Shampoo 650ml,Beauty and Personal Care,Haircare,L'Oreal,545,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Mamaearth Onion Hair Oil 250ml,Beauty and Personal Care,Haircare,Mamaearth,499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Philips Series 3000 Cordless Beard Trimmer,Beauty and Personal Care,Grooming,Philips,1695,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Gillette Mach3 Turbo Razor + 4 Blades,Beauty and Personal Care,Grooming,Gillette,699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Nivea Cocoa Nourish Body Lotion 600ml,Beauty and Personal Care,Bath & Body,Nivea,425,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,The Body Shop Tea Tree Body Wash 250ml,Beauty and Personal Care,Bath & Body,The Body Shop,595,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Maybelline Lash Sensational Mascara,Beauty and Personal Care,Makeup,Maybelline,449,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Cetaphil Gentle Skin Cleanser 500ml,Beauty and Personal Care,Skincare,Cetaphil,899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Calvin Klein CK One Eau de Toilette 100ml,Perfumes and Fragrances,Eau de Toilette,Calvin Klein,3699,MATCHED,/product-images/demo-6.webp,2,Verified local studio photo
+NEW_NEXORA,,Chanel Coco Noir Eau de Parfum 100ml,Perfumes and Fragrances,Eau de Parfum,Chanel,13900,MATCHED,/product-images/demo-7.webp,2,Verified local studio photo
+NEW_NEXORA,,Dior J'adore Eau de Parfum 100ml,Perfumes and Fragrances,Eau de Parfum,Dior,12500,MATCHED,/product-images/demo-8.webp,2,Verified local studio photo
+NEW_NEXORA,,Dolce & Gabbana Dolce Shine EDP 75ml,Perfumes and Fragrances,Eau de Parfum,Dolce & Gabbana,6850,MATCHED,/product-images/demo-9.webp,2,Verified local studio photo
+NEW_NEXORA,,Gucci Bloom Eau de Parfum 100ml,Perfumes and Fragrances,Eau de Parfum,Gucci,9800,MATCHED,/product-images/demo-10.webp,2,Verified local studio photo
+NEW_NEXORA,,Davidoff Cool Water Men's EDT 125ml,Perfumes and Fragrances,Eau de Toilette,Davidoff,4250,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Titan Skinn Raw Eau de Parfum 100ml,Perfumes and Fragrances,Eau de Parfum,Titan Skinn,2395,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Bella Vita Luxury CEO Man EDP 100ml,Perfumes and Fragrances,Eau de Parfum,Bella Vita,699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Nivea Fresh Active Men's Deodorant 150ml,Perfumes and Fragrances,Deodorants,Nivea,225,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Victoria's Secret Pure Seduction Body Mist 250ml,Perfumes and Fragrances,Body Mists,Victoria's Secret,1799,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Dyson V8 Absolute Cordless Vacuum Cleaner,Home Appliances,Vacuum Cleaners,Dyson,32900,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Philips PowerPro Compact Bagless Vacuum,Home Appliances,Vacuum Cleaners,Philips,7999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Philips Dry Iron GC1905 1440W,Home Appliances,Irons,Philips,1599,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Tefal Steam Iron FV2838 2400W,Home Appliances,Irons,Tefal,3299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Honeywell Air Touch V2 Air Purifier,Home Appliances,Air Purifiers,Honeywell,8499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Kent Grand Plus RO + UV Water Purifier,Home Appliances,Water Purifiers,Kent,16999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Crompton SilentPro Enso Ceiling Fan 1200mm,Home Appliances,Fans,Crompton,3499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Bajaj PMH 25 DLX 24L Personal Air Cooler,Home Appliances,Air Coolers,Bajaj,4999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Bosch 7kg 5-Star Front Load Washing Machine,Home Appliances,Washing Machines,Bosch,31990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,IFB 25L Convection Microwave Oven,Home Appliances,Microwaves,IFB,13490,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,LG 260L 3-Star Frost-Free Double Door Fridge,Home Appliances,Refrigerators,LG,26490,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Racold Eterno Pro 15L Storage Water Heater,Home Appliances,Water Heaters,Racold,8999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Philips Viva Collection 4.1L Digital Air Fryer,Kitchen Appliances,Air Fryers,Philips,8499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Prestige Iris 750W 4-Jar Mixer Grinder,Kitchen Appliances,Mixer Grinders,Prestige,3299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Sujata Dynamix 900W Heavy-Duty Mixer Grinder,Kitchen Appliances,Mixer Grinders,Sujata,5899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Prestige PKOSS 1.5L Electric Kettle,Kitchen Appliances,Electric Kettles,Prestige,799,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Philips 2000W Digital Induction Cooktop,Kitchen Appliances,Induction Cooktops,Philips,2899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Morphy Richards 2-Slice Pop-Up Toaster,Kitchen Appliances,Toasters,Morphy Richards,1899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Borosil Prima 42L Oven Toaster Griller,Kitchen Appliances,OTGs,Borosil,8999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Nespresso Essenza Mini Espresso Machine,Kitchen Appliances,Coffee Makers,Nespresso,13990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Prestige 5L Svachh Aluminium Pressure Cooker,Kitchen Appliances,Cookware,Prestige,2199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Hawkins Futura Non-Stick Dosa Tawa 28cm,Kitchen Appliances,Cookware,Hawkins,1599,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Wonderchef Nutri-Blend 400W Personal Blender,Kitchen Appliances,Blenders,Wonderchef,2699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Milton Thermosteel Flip Lid Flask 1L,Kitchen Appliances,Storage & Flasks,Milton,999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Green Soul Monster Ergonomic Office Chair,Furniture,Office Chairs,Green Soul,14990,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Wakefit ShapeSense Orthopedic Memory Foam Mattress Queen,Furniture,Mattresses,Wakefit,11999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,IKEA LINNMON / ADILS Study Desk 120cm,Furniture,Study Desks,IKEA,4999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Solimo Engineered Wood 5-Tier Bookshelf,Furniture,Bookshelves,Solimo,4299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Urban Ladder Solid Sheesham Coffee Table,Furniture,Coffee Tables,Urban Ladder,8999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Nilkamal 4-Shelf Multipurpose Plastic Storage Rack,Furniture,Storage Racks,Nilkamal,2199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,DeckUp Engineered Wood TV Entertainment Unit,Furniture,TV Units,DeckUp,5499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Pepperfry Foldable Wall-Mounted Laptop Table,Furniture,Study Desks,Pepperfry,2499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Godrej Interio Compact 2-Door Steel Wardrobe,Furniture,Wardrobes,Godrej Interio,16999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Sleepwell Dual-Layer Foam Folding Guest Bed,Furniture,Beds,Sleepwell,7499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Philips Hue White Ambiance Table Lamp,Home Decor,Table Lamps,Philips,4999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Ajanta Silent Sweep Minimalist Wall Clock 12-inch,Home Decor,Wall Clocks,Ajanta,649,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Story@Home Blackout Eyelet Curtains Set of 2 (7ft),Home Decor,Curtains,Story@Home,1399,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Art Street Set of 10 Gallery Wall Photo Frames,Home Decor,Photo Frames,Art Street,999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Ugaoo Ceramic Indoor Planter Set of 3,Home Decor,Indoor Planters,Ugaoo,899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Home Centre Handwoven Cotton Cushion Covers (Set of 5),Home Decor,Soft Furnishings,Home Centre,1199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Aura Warm White Copper Wire Fairy Lights 10m,Home Decor,Decorative Lighting,Aura,299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Jaipur Rugs Geometric Cotton Area Carpet 5x7ft,Home Decor,Rugs & Carpets,Jaipur Rugs,3499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Iris Reed Diffuser Lemongrass 100ml,Home Decor,Home Fragrance,Iris,499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,ExclusiveLane Handcrafted Brass Table Diya Pair,Home Decor,Showpieces,ExclusiveLane,1299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,LEGO Classic Medium Creative Brick Box 484 pcs,Kids and Toys,Building Blocks,LEGO,2799,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Hot Wheels 10-Car Gift Pack Die-Cast Vehicles,Kids and Toys,Die-Cast Cars,Hot Wheels,1499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Hasbro Monopoly Classic Board Game,Kids and Toys,Board Games,Hasbro,1199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Funskool Uno Classic Card Game,Kids and Toys,Card Games,Mattel,199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Rubik's 3x3 Speed Cube Original,Kids and Toys,Puzzles,Rubik's,499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Skillmatics Flash Cards Science & Space,Kids and Toys,Educational Toys,Skillmatics,399,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Barbie Dreamtopia Princess Fashion Doll,Kids and Toys,Dolls & Action Figures,Barbie,899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Smartivity Hydraulic Crane STEM DIY Kit,Kids and Toys,Educational Toys,Smartivity,1099,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Dimpy Stuff Plush Teddy Bear 45cm,Kids and Toys,Soft Toys,Dimpy,699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Intex Inflatable Swimming Pool 5ft,Kids and Toys,Outdoor Toys,Intex,1299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Pampers Active Baby Diapers Large 64 Count,Baby Care,Diapers & Wipes,Pampers,1099,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Huggies Complete Comfort Wet Wipes 216 Count,Baby Care,Diapers & Wipes,Huggies,449,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Philips Avent Natural Response Feeding Bottle 260ml,Baby Care,Feeding Bottles,Philips Avent,649,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Himalaya Gentle Baby Lotion 400ml,Baby Care,Baby Skincare,Himalaya,295,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Johnson's Baby No More Tears Shampoo 500ml,Baby Care,Baby Skincare,Johnson's,365,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Sebamed Baby Protective Facial Cream 50ml,Baby Care,Baby Skincare,Sebamed,495,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,LuvLap Comfy Baby Stroller & Pram,Baby Care,Baby Gear,LuvLap,5499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Mee Mee Digital Baby Bath Thermometer,Baby Care,Bath Safety,Mee Mee,349,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Chicco Soft Silicone Teether Cooling Ring,Baby Care,Teethers,Chicco,299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,R for Rabbit First Feed High Chair,Baby Care,Baby Gear,R for Rabbit,3899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Atomic Habits by James Clear (Paperback),Books and Stationery,Non-Fiction,Penguin,449,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,The Psychology of Money by Morgan Housel,Books and Stationery,Non-Fiction,Jaico,325,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Ikigai: Japanese Secret to a Long Life (Hardcover),Books and Stationery,Non-Fiction,Penguin,399,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,The Alchemist by Paulo Coelho (Paperback),Books and Stationery,Fiction,HarperCollins,265,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Classmate Pulse Spiral Notebook Pack of 6 (A4),Books and Stationery,Notebooks,Classmate,480,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Parker Vector Matte Black Rollerball Pen,Books and Stationery,Pens & Markers,Parker,375,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Pilot V7 Hi-Tecpoint Liquid Ink Pens Pack of 3,Books and Stationery,Pens & Markers,Pilot,210,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Post-it Super Sticky Notes Cube 400 Sheets,Books and Stationery,Desk Organizers,3M Post-it,285,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Casio FX-991CW Scientific Calculator,Books and Stationery,Calculators,Casio,1495,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Faber-Castell Connector Sketch Pens 25 Shades,Books and Stationery,Art Supplies,Faber-Castell,199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Kabeer Mesh Metal Desk Organizer 7-Compartment,Books and Stationery,Desk Organizers,Kabeer,549,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Moleskine Classic Ruled Hardcover Notebook,Books and Stationery,Notebooks,Moleskine,1799,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Boldfit TPE Non-Slip Yoga Mat 6mm with Strap,Sports and Fitness,Yoga & Mats,Boldfit,699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Kore PVC Hex Dumbbell Set 10kg (2x5kg),Sports and Fitness,Dumbbells & Weights,Kore,1199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Yonex Nanoray Light 18i Badminton Racquet,Sports and Fitness,Badminton,Yonex,1899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Nivia Storm Rubber Football Size 5,Sports and Fitness,Football,Nivia,499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,SG RSD Spark Kashmir Willow Cricket Bat,Sports and Fitness,Cricket,SG,1599,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Strauss Adjustable Skipping Jump Rope,Sports and Fitness,Cardio Gear,Strauss,299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Decathlon Resistance Loop Bands Set of 5,Sports and Fitness,Strength Bands,Domyos,549,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Vector X Matte Black Cycling Helmet,Sports and Fitness,Cycling,Vector X,999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Cosco Championship Tennis Balls Tube of 3,Sports and Fitness,Tennis,Cosco,265,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Optimum Nutrition Gold Standard Whey 1kg,Sports and Fitness,Nutrition,ON,3299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Boldfit Insulated Gym Shaker Bottle 700ml,Sports and Fitness,Hydration,Boldfit,279,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Nivia Adjustable Wrist Support Pair,Sports and Fitness,Protective Gear,Nivia,249,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Bosch GSB 500W 10mm Impact Drill Kit,Hardware and Power Tools,Drill Machines,Bosch,3499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Stanley 69-Piece Home Repair Hand Tool Kit,Hardware and Power Tools,Hand Tool Kits,Stanley,2899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Taparia 12-Piece Ring Spanner Wrench Set,Hardware and Power Tools,Wrenches,Taparia,1099,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Black+Decker 3.6V Cordless Screwdriver,Hardware and Power Tools,Screwdrivers,Black+Decker,1899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Freemans 5m Lockable Measuring Tape,Hardware and Power Tools,Measuring Tools,Freemans,249,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Bosch GLM 40 Laser Distance Measurer,Hardware and Power Tools,Measuring Tools,Bosch,4499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,3M Heavy-Duty Double-Sided Mounting Tape 5m,Hardware and Power Tools,Adhesives,3M,349,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Pidilite Fevicol SH Synthetic Resin Adhesive 1kg,Hardware and Power Tools,Adhesives,Pidilite,295,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,WD-40 Multi-Use Maintenance Spray 420ml,Hardware and Power Tools,Lubricants,WD-40,449,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Safety Work Gloves Cut-Resistant (2 Pairs),Hardware and Power Tools,Safety Gear,Stanley,399,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,70mai A500S Pro Plus+ Dual Dash Cam,Automotive Accessories,Dash Cams,70mai,8999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Bergmann Typhoon Heavy-Duty Digital Tyre Inflator,Automotive Accessories,Tyre Inflators,Bergmann,2499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Portronics Clamp M3 Dashboard Car Phone Mount,Automotive Accessories,Phone Mounts,Portronics,449,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,3M Car Care Shampoo & Wax Kit,Automotive Accessories,Car Care,3M,799,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Vega Crux Matte Black Full-Face Helmet,Automotive Accessories,Helmets,Vega,1499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Autofurnish 3D Waterproof Car Floor Mats (Set of 5),Automotive Accessories,Interior Gear,Autofurnish,1999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Ambi Pur Car Air Freshener Lavender 7.5ml,Automotive Accessories,Air Fresheners,Ambi Pur,349,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Philips X-tremeVision Pro150 H4 Headlight Bulb Pair,Automotive Accessories,Lighting,Philips,1299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,SOFTSPUN Microfiber Car Cleaning Towels Pack of 4,Automotive Accessories,Car Care,SOFTSPUN,399,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Boat Dual-Port Rapid Car Charger 36W Metal,Automotive Accessories,Chargers,boAt,549,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Pedigree Adult Dry Dog Food Chicken & Veg 10kg,Pet Supplies,Dog Food,Pedigree,2149,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Royal Canin Maxi Adult Dog Food 4kg,Pet Supplies,Dog Food,Royal Canin,3099,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Whiskas Adult Dry Cat Food Ocean Fish 3kg,Pet Supplies,Cat Food,Whiskas,1125,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Drools Purepet Tuna & Salmon Cat Treats 100g,Pet Supplies,Cat Food,Drools,199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Pets Empire Stainless Steel Double Pet Bowl Set,Pet Supplies,Bowls & Beds,Pets Empire,499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Heads Up For Tails Orthopedic Dog Bed Large,Pet Supplies,Bowls & Beds,HUFT,2999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Buraq Self-Cleaning Slicker Grooming Brush,Pet Supplies,Toys & Grooming,Buraq,349,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Trixie Heavy-Duty Nylon Retractable Dog Leash 5m,Pet Supplies,Collars & Leashes,Trixie,799,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Litter Box High-Rim Covered Cat Tray + Scoop,Pet Supplies,Litter,Petsafe,1499,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,KONG Classic Durable Rubber Chew Toy,Pet Supplies,Toys & Grooming,KONG,899,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,American Tourister Kamiliant Cabin Trolley 55cm,Travel and Luggage,Cabin Trolleys,American Tourister,3299,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Safari Pentagon Hard-Sided Check-in Luggage 65cm,Travel and Luggage,Check-in Luggage,Safari,4199,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Urban Jungle Charcoal Canvas Weekend Duffel Bag,Travel and Luggage,Duffel Bags,Urban Jungle,2499,MATCHED,/product-images/acc-travel-bag.jpg,6,Verified local studio photo
+NEW_NEXORA,,Skybags Brat 30L Water-Resistant Backpack,Travel and Luggage,Backpacks,Skybags,1199,MATCHED,/product-images/demo-175.webp,6,Verified local studio photo
+NEW_NEXORA,,Wildcraft Wiki 45L Hiking Rucksack,Travel and Luggage,Backpacks,Wildcraft,2999,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Lavie Luxe 6-Piece Packing Cube Organizer Set,Travel and Luggage,Travel Organizers,Lavie,799,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Urban Forest Dark Brown Leather Bifold Wallet,Travel and Luggage,Wallets & Organizers,Urban Forest,699,MATCHED,/product-images/acc-wallet.jpg,6,Verified local studio photo
+NEW_NEXORA,,Fossil Classic Steel Chronograph Wrist Watch,Travel and Luggage,Travel Accessories,Fossil,7995,MATCHED,/product-images/demo-94.webp,2,Verified local studio photo
+NEW_NEXORA,,Bange Travel Neck Pillow Memory Foam,Travel and Luggage,Comfort Gear,Bange,699,PENDING_PHOTO,,0,Needs exact verified product photo (left blank rather than using wrong image)
+NEW_NEXORA,,Ray-Ban Classic Aviator Gradient Sunglasses,Travel and Luggage,Travel Eyewear,Ray-Ban,6490,MATCHED,/product-images/demo-155.webp,3,Verified local studio photo
